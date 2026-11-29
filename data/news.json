@@ -1,6 +1,34 @@
 {
-  "fetched_at": "2026-11-29T00:27:49.245Z",
+  "fetched_at": "2026-11-29T08:37:59.029Z",
   "items": [
+    {
+      "id": "forum:158577",
+      "source": "Cardano Forum",
+      "title_en": "Cardano生态SecondFi钱包被盗后已有1亿枚ADA成功返还",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-secondfi-1-ada/158577",
+      "date": "2026-11-29T03:08:50.554Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Efter att SecondFi-plånboken i Cardano-ekosystemet blev stulen har 100 miljoner ADA framgångsrikt återbetalats.",
+      "summary_sv": "",
+      "_title_sha": "23651f745b82",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:158576",
+      "source": "Cardano Forum",
+      "title_en": "카르다노 재단(CF)이 만드는 신뢰 인프라: 규제 자산, 스타트업, 투명한 재무, 그리고 현실 데이터 증명",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cf/158576",
+      "date": "2026-11-29T01:21:56.314Z",
+      "score": 0,
+      "comments": 2,
+      "title_sv": "Cardano Foundation (CF) bygger tillitsinfrastruktur: reglerade tillgångar, startups, transparent ekonomi och verifierbara reala data",
+      "summary_sv": "",
+      "_title_sha": "2a9db6cefbba",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158575",
       "source": "Cardano Forum",
@@ -83,34 +111,6 @@
       "title_sv": "Cardano Blockchain project management vinner på APM Awards 2026",
       "summary_sv": "",
       "_title_sha": "72f4fb49d7d0",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158547",
-      "source": "Cardano Forum",
-      "title_en": "Cardano Governance Hour #14 | Deep Dive into Mesh SDK Maintenance 2026 (01 December)",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano-governance-hour-14-deep-dive-into-mesh-sdk-maintenance-2026-01-december/158547",
-      "date": "2026-11-27T12:12:49.619Z",
-      "score": 1,
-      "comments": 0,
-      "title_sv": "Cardano Governance Hour #14 | Djupdykning i underhåll av Mesh SDK 2026 (1 december)",
-      "summary_sv": "",
-      "_title_sha": "243e54d5f814",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158546",
-      "source": "Cardano Forum",
-      "title_en": ":es: SPANISH DUBBING RealFi. ¿Otro vídeo de TOKEN? Pues sí . En esta presentación, @jjt | RealFi 21 Nov 2026",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/spanish-dubbing-realfi-otro-video-de-token-pues-si-en-esta-presentacion-jjt-realfi-21-nov-2026/158546",
-      "date": "2026-11-27T11:51:40.437Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": ":es: SPANSK DUBBNING RealFi. Ännu en video av TOKEN? Jo. I denna presentation, @jjt | RealFi 21 nov 2026",
-      "summary_sv": "",
-      "_title_sha": "5ac19c1bf27a",
       "_summary_sha": ""
     },
     {
