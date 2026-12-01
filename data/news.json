@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-11-30T21:14:22.911Z",
+  "fetched_at": "2026-12-01T10:42:30.676Z",
   "items": [
+    {
+      "id": "forum:158623",
+      "source": "Cardano Forum",
+      "title_en": "Cardano vs Solana: differences in token creation and transaction fees",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-vs-solana-differences-in-token-creation-and-transaction-fees/158623",
+      "date": "2026-12-01T10:41:22.562Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Cardano vs Solana: skillnader i token-skapande och transaktionsavgifter",
+      "summary_sv": "",
+      "_title_sha": "9986d0ca7292",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158612",
       "source": "Cardano Forum",
@@ -8,8 +22,8 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/cardano-nigeria-community-townhall-1st-edition/158612",
       "date": "2026-11-30T13:58:01.092Z",
-      "score": 4,
-      "comments": 2,
+      "score": 5,
+      "comments": 3,
       "title_sv": "CARDANO NIGERIA COMMUNITY TOWNHALL - 1ST EDITION",
       "summary_sv": "",
       "_title_sha": "b03f3663791d",
@@ -97,20 +111,6 @@
       "title_sv": "Påverkan på Cardano av IOG:s kärnteams fullständiga utbrytning",
       "summary_sv": "",
       "_title_sha": "40a099fa4082",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158591",
-      "source": "Cardano Forum",
-      "title_en": "다섯 가지 클라이언트의 공동 블록 생성이 Cardano에 의미하는 바",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano/158591",
-      "date": "2026-11-30T03:25:47.596Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Vad gemensam blockskapande för fem klienter betyder för Cardano",
-      "summary_sv": "",
-      "_title_sha": "9355dc049b28",
       "_summary_sha": ""
     },
     {
