@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T11:20:26.873Z",
+  "fetched_at": "2026-12-04T07:47:24.704Z",
   "summary": {
     "pool_id_bech32": "pool1t9ckjy949dk97prfs6any8xdjyq9du6prnplx06n4fcn5jgukhc",
     "active_stake": "126403684088",
@@ -12,7 +12,7 @@
     "sigma": 0.0000058678548598586255,
     "pool_status": "registered"
   },
-  "current_epoch": null,
+  "current_epoch": 671,
   "recent_blocks": [
     {
       "epoch_no": 658,
