@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T16:53:01.853Z",
+  "fetched_at": "2026-12-04T23:49:37.705Z",
   "items": [
     {
       "id": "gov:gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr",
@@ -7,15 +7,15 @@
       "type": "TreasuryWithdrawals",
       "proposed_epoch": 670,
       "expiration_epoch": 677,
-      "title_en": "TreasuryWithdrawals proposal",
-      "summary_en": "",
+      "title_en": "Withdraw ₳2,317,500 for Mithril Protocol continuous development and maintenance",
+      "summary_en": "Teragone Factory requests ₳2,317,500 from the Cardano Treasury to fund one quarter, Q1 2027, of continued Mithril protocol development, administered by Intersect.\n\nMithril is Cardano’s stake-based threshold multi-signature protocol which allows nodes, wallets, exchanges and light clients bootstrap and verify Cardano state in minutes instead of hours, without trusting a centralised provider.\n\nThe quarter covers six milestones:\n\n* Ledger state certification (MVP): a new certificate type so any client can download and verify the Cardano ledger state.  \n* Mithril Signer Rust library, published on crates.io, so new Rust-based node implementations can produce valid Mithril signatures, supporting node diversity.  \n* Guided setup for the Mithril relay and for the aggregator, cutting SPO setup from 30–60 minutes to around 5.  \n* Debt reduction and maintenance: critical and high-severity bugs resolved, new Cardano node versions supported.  \n* Hosting of production and testing aggregators, SNARK provers, artifacts and Leios readiness.",
       "url": "https://gov.tools/governance_actions/gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr",
       "block_time": "2026-11-27T10:31:30.000Z",
       "deposit_ada": 100000,
-      "title_sv": "TreasuryWithdrawals-förslag",
-      "summary_sv": "",
-      "_title_sha": "e881a7cf9210",
-      "_summary_sha": ""
+      "title_sv": "Ta ut ₳2,317,500 för Mithril Protocol kontinuerlig utveckling och underhåll",
+      "summary_sv": "Teragone Factory ansöker om 2 317 500 ₳ från Cardano Treasury för att finansiera ett kvartal, Q1 2027, av fortsatt Mithril-protokollutveckling, administrerad av Intersect.\n\nMithril är Cardanos stake-baserade threshold multi-signature-protokoll som gör det möjligt för noder, plånböcker, börser och lätta klienter att bootstrappa och verifiera Cardano-state på minuter istället för timmar, utan att lita på en centraliserad leverantör.\n\nKvartalet omfattar sex milestones:\n\n* Ledger state certification (MVP): en ny certifikattyp så att vilken klient som helst kan ladda ner och verifiera Cardano-ledger state. * Mithril Signer-biblioteket för Rust, publicerat på crates.io, vilket möjliggör att nya Rust-baserade nodimplementationer kan generera giltiga Mithril-signaturer och därmed stödja noddiversitet.\n* Guidad installation för Mithril-relä och aggregator, vilket minskar SPO-implementationstiden från 30–60 minuter till cirka 5 minuter.\n* Skuldnedbringning och underhåll: kritiska och högt prioriterade buggar åtgärdade, stöd för nya Cardano-nodversioner.\n* Värdtjänster för produktions- och testaggregatorer, SNARK-provers, artefakter och Leios-redovisning.",
+      "_title_sha": "238216fa69a8",
+      "_summary_sha": "b4db06dccbe2"
     },
     {
       "id": "gov:gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt",
@@ -23,15 +23,15 @@
       "type": "TreasuryWithdrawals",
       "proposed_epoch": 670,
       "expiration_epoch": 677,
-      "title_en": "TreasuryWithdrawals proposal",
-      "summary_en": "",
+      "title_en": "Withdraw  3,120,000 ada for Republic Integration: Wallet, & Token Management",
+      "summary_en": "Republic requests a treasury withdrawal of 3,120,000 ada to integrate Cardano into its regulated private markets and on-chain infrastructure.\n\nThe work is delivered in two phases, each tied to a milestone with acceptance criteria that DReps can verify:\n\n1. **Republic Wallet:** Cardano Native Token (CNT) support so users can hold, send, and receive Cardano-based assets, with every new Republic Wallet also provisioning a self-custodial Cardano wallet.  \n2. **Token Management Platform c/o Upside:** Cardano-based assets connected to Republic's post-issuance tooling, including token holder management, cap table management, and licensed transfer agent services.\n\nRepublic and its subsidiaries hold broker-dealer, ATS, and transfer agent licenses and operate a registered funding portal, so Cardano gains a regulated path for issuers and investors without building one from scratch. The proposal aligns with Pillar 2 (Adoption & Utility) and Pillar 4 (Community & Ecosystem Growth) of the Cardano strategy framework.",
       "url": "https://gov.tools/governance_actions/gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt",
       "block_time": "2026-11-26T15:28:15.000Z",
       "deposit_ada": 100000,
-      "title_sv": "TreasuryWithdrawals-förslag",
-      "summary_sv": "",
-      "_title_sha": "e881a7cf9210",
-      "_summary_sha": ""
+      "title_sv": "Ta ut 3,120,000 ADA för Republic Integration: Wallet, & Token Management",
+      "summary_sv": "Republic begär ett uttag ur treasury på 3 120 000 ADA för att integrera Cardano i dess reglerade privata marknader och on-chain-infrastruktur.\n\nArbetet levereras i två faser, var och en kopplad till en milstolpe med acceptanskriterier som DReps kan verifiera:\n\n1. **Republic Wallet:** Stöd för Cardano Native Token (CNT) så att användare kan hålla, skicka och ta emot Cardano-baserade tillgångar, där varje ny Republic Wallet också tillhandahåller en självförvaltande Cardano-plånbok.\n2. **Token Management Platform c/o Upside:** Cardano-baserade tillgångar kopplade till Republics verktyg för post-issuance, inklusive hantering av token holders, cap table management och licensierade tjänster för transfer agent.\n\nRepublic och dess dotterbolag innehar licenser som broker-dealer, ATS och transfer agent, samt driver en registrerad funding portal. Detta ger Cardano en reglerad väg för issuers och investors utan att behöva bygga en sådan från grunden. Förslaget är förenligt med Pillar 2 (Adoption & Utility) och Pillar 4 (Community & Ecosystem Growth) i Cardanos strategiska ramverk.",
+      "_title_sha": "a63312bd3b37",
+      "_summary_sha": "d335f6973661"
     },
     {
       "id": "gov:gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux",
@@ -39,15 +39,15 @@
       "type": "TreasuryWithdrawals",
       "proposed_epoch": 668,
       "expiration_epoch": 675,
-      "title_en": "TreasuryWithdrawals proposal",
-      "summary_en": "",
+      "title_en": "Mesh SDK Maintenance 2026: the first year of yearly funding",
+      "summary_en": "This proposal bootstraps something Cardano doesn't have yet: year-based Treasury funding for maintaining a core developer SDK. Mesh is one of the most used open-source toolkits on Cardano. We used 2026 as the first reference year: we did the work, without dedicated funding, and measured what a year of Mesh maintenance really takes. Now we have the facts to define yearly maintenance proposals: real cost, real output, and reporting DReps can check. This proposal funds the reference year. From 2027 on, we submit one maintenance proposal at the start of each year, built on it. The Mesh crew are a few quite dedicated folks, Cardano citizens for many years, and our work has echoed quite a bit into the Cardano developer ecosystem where we live and work.\n\n**In short:**\n\n- **What this bootstraps.** Yearly funding for Mesh maintenance: one proposal per year, with a plan, quarterly public reports and unspent funds returned.\n- **What Mesh is.** A free, open-source toolkit for building Cardano apps: wallets, dApps, payment services, exchanges and more, in a few lines of code.\n- **Why it matters.** Downloads of our main package more than doubled this year (311,234 from 1 January to 7 November 2026, against 127,746 in the same months of 2025), and 889 projects on GitHub depend on it, including Aiken, the Cardano Foundation developer portal, Intersect's Constitutional Committee toolkit, Masumi",
       "url": "https://gov.tools/governance_actions/gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux",
       "block_time": "2026-11-16T15:48:56.000Z",
       "deposit_ada": 100000,
-      "title_sv": "TreasuryWithdrawals-förslag",
-      "summary_sv": "",
-      "_title_sha": "e881a7cf9210",
-      "_summary_sha": ""
+      "title_sv": "Underhåll av Mesh SDK 2026: det första året med årlig finansiering",
+      "summary_sv": "Detta förslag etablerar något som Cardano saknar idag: årsbaserad finansiering från treasuryn för att upprätthålla en core developer SDK. Mesh är en av de mest använda open-source-verktygslådorna på Cardano. Vi använde 2026 som det första referensåret: vi utförde arbetet utan dedikerad finansiering och mätte vad ett års underhåll av Mesh verkligen kräver. Nu har vi de fakta som behövs för att definiera årliga underhållsförslag: verklig kostnad, verklig output och rapportering som DReps kan verifiera. Detta förslag finansierar referensåret. Från och med 2027 kommer vi att lämna in ett underhållsförslag i början av varje år, baserat på detta. Mesh-teamet består av några mycket engagerade personer, Cardano-medborgare i många år, och vårt arbete har haft ett betydande genomslag i Cardano-utvecklarökosystemet där vi verkar.\n\n**Kort sammanfattning:**\n\n- **Vad detta möjliggör.** Årlig finansiering för underhåll av Mesh: ett förslag per år, med en plan, kvartalsvisa offentliga rapporter och återbäring av outnyttjade medel.\n- **Vad Mesh är.** Ett gratis, öppen källkod-verktygslåda för att bygga Cardano-appar: plånböcker, dApps, betalningstjänster, börser och mer, med några rader kod.\n- **Varför det är viktigt.** Nedladdningarna av vårt huvudpaket mer än fördubblades i år (311 234 från 1 januari till 7 november 2026, mot 127 746 under samma månader 2025), och 889 projekt på GitHub bero på det, inklusive Aiken, Cardano Foundations utvecklarportal, Intersects verktygslåda för det konstitutionella utskottet, Masumi",
+      "_title_sha": "a374ab9383bf",
+      "_summary_sha": "a67475d58f9a"
     },
     {
       "id": "gov:gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz",
@@ -55,15 +55,15 @@
       "type": "TreasuryWithdrawals",
       "proposed_epoch": 668,
       "expiration_epoch": 675,
-      "title_en": "TreasuryWithdrawals proposal",
-      "summary_en": "",
+      "title_en": "Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ada",
+      "summary_en": "The Cardano Foundation requests 24,995,775 ada (US\\$4,999,155 at an assumed rate of US\\$0.20 per ada) to run a single Cardano-branded presence at 12 industry conferences between January and December 2027, each with a side event, four of them hackathons, and to pay for Cardano builders to travel to and take part in those events. The total stays within the US\\$5 million budget shared earlier with the community. The Foundation will not charge for its own staff time and will make no profit from this proposal.\n\nThe proposal renews the Unified Global Events Marketing Strategy that the Cardano Foundation, EMURGO, and Rare Network delivered between August 2025 and July 2026, with Treasury funding approved in 2025 with nearly 70% DRep support. That program ran 20 activities across South America, North America, Europe, Africa, and Asia, gave 79 ecosystem projects a stage, and met or exceeded every KPI set in the original proposal.\n\nFor 2027, the Foundation proposes three changes: builders get their travel funded, the Foundation is accountable for every event while working with local partners where its own presence runs thinner, and the program runs on a calendar year that follows the regional priorities of the Cardano 2030 Strategy.",
       "url": "https://gov.tools/governance_actions/gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz",
       "block_time": "2026-11-16T15:15:16.000Z",
       "deposit_ada": 100000,
-      "title_sv": "TreasuryWithdrawals-förslag",
-      "summary_sv": "",
-      "_title_sha": "e881a7cf9210",
-      "_summary_sha": ""
+      "title_sv": "Cardano Global Events 2027: Uttag ur treasury på 24 995 775 ADA",
+      "summary_sv": "Cardano Foundation begär 24 995 775 ADA (4 999 155 USD vid en antagen kurs på 0,20 USD per ADA) för att driva en enda Cardano-varumärkesnärvaro vid 12 branschkonferenser mellan januari och december 2027, varav varje konferens har en sidohändelse, varav fyra är hackathons, samt för att betala för Cardano builders att resa till och delta i dessa evenemang. Det totala beloppet håller sig inom den tidigare meddelade budgeten på 5 miljoner USD som delas med gemenskapen. Stiftelsen kommer inte att ta betalt för sin egen personals tid och kommer inte att göra vinst på detta förslag.\n\nFörslaget förnyar den samlade globala marknadsföringsstrategin för evenemang som Cardano Foundation, EMURGO och Rare Network levererade mellan augusti 2025 och juli 2026, med finansiering från Treasury som godkändes 2025 med nästan 70 % DRep-stöd. Det programmet genomförde 20 aktiviteter i Sydamerika, Nordamerika, Europa, Afrika och Asien, gav 79 ekosystemprojekt en plattform och uppnådde eller överträffade varje KPI som fastställdes i det ursprungliga förslaget.\n\nFör 2027 föreslår Foundation tre ändringar: builders får sin resefinansiering täckt, Foundation är ansvarig för varje evenemang medan man samarbetar med lokala partners där dess egen närvaro är mindre, och programmet följer ett kalenderår som är anpassat efter de regionala prioriteterna i Cardano 2030-strategin.",
+      "_title_sha": "0ccc867fd89d",
+      "_summary_sha": "5d2b749d8b82"
     }
   ]
 }

@@ -1,6 +1,48 @@
 {
-  "fetched_at": "2026-12-04T16:52:59.590Z",
+  "fetched_at": "2026-12-04T23:48:49.139Z",
   "items": [
+    {
+      "id": "forum:158718",
+      "source": "Cardano Forum",
+      "title_en": "MCP server for AI agents and a public x402 facilitator on Cardano mainnet",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/mcp-server-for-ai-agents-and-a-public-x402-facilitator-on-cardano-mainnet/158718",
+      "date": "2026-12-04T22:35:35.395Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "MCP-server för AI-agenter och en offentlig x402-facilitator på Cardano mainnet",
+      "summary_sv": "",
+      "_title_sha": "8ccea67e4f5e",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:158712",
+      "source": "Cardano Forum",
+      "title_en": "Introducing Cardano Tools [TOOLS]",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/introducing-cardano-tools-tools/158712",
+      "date": "2026-12-04T19:19:25.301Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Introducing Cardano Tools [TOOLS]",
+      "summary_sv": "",
+      "_title_sha": "137fa53d98f1",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:158711",
+      "source": "Cardano Forum",
+      "title_en": "What does \"quantum resistant\" cover in KERI/Veridian?",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/what-does-quantum-resistant-cover-in-keri-veridian/158711",
+      "date": "2026-12-04T18:59:44.834Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Vad omfattas av \"kvantsäker\" i KERI/Veridian?",
+      "summary_sv": "",
+      "_title_sha": "903e9ac6b358",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158707",
       "source": "Cardano Forum",
@@ -69,48 +111,6 @@
       "title_sv": ":es: SPANSK DUBBNING Svar från Midnight och Cardano på NSA-anklagelsen | CH 2 Dec 2026 (DEL 1 AV 2)",
       "summary_sv": "",
       "_title_sha": "7aacea38dd4d",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158688",
-      "source": "Cardano Forum",
-      "title_en": "What do you mean M?",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/what-do-you-mean-m/158688",
-      "date": "2026-12-03T14:21:13.733Z",
-      "score": 2,
-      "comments": 0,
-      "title_sv": "Vad menar du med M?",
-      "summary_sv": "",
-      "_title_sha": "ace44ebbc938",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158680",
-      "source": "Cardano Forum",
-      "title_en": ":es: SPANISH DUBBING Selune y Moonbit | CH  30 Nov 2026",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/spanish-dubbing-selune-y-moonbit-ch-30-nov-2026/158680",
-      "date": "2026-12-03T12:15:38.178Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": ":es: SPANSK DUBBNING Selune y Moonbit | CH 30 nov 2026",
-      "summary_sv": "",
-      "_title_sha": "5e2318c07812",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158673",
-      "source": "Cardano Forum",
-      "title_en": "Ratify Weekly #6: Mesh SDK now needs 53% of undecided stake; CF Events needs ₳274M to switch",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/ratify-weekly-6-mesh-sdk-now-needs-53-of-undecided-stake-cf-events-needs-274m-to-switch/158673",
-      "date": "2026-12-03T10:35:02.740Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Ratify Weekly #6: Mesh SDK kräver nu 53 % av det obestämda staketet; CF Events behöver ₳274M för att växla",
-      "summary_sv": "",
-      "_title_sha": "0e317816adf7",
       "_summary_sha": ""
     },
     {
