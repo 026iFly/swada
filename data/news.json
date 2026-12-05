@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-05T07:28:44.455Z",
+  "fetched_at": "2026-12-05T17:03:27.984Z",
   "items": [
+    {
+      "id": "forum:158724",
+      "source": "Cardano Forum",
+      "title_en": ":es: SPANISH DUBBING Una Hoja de Ruta para la Migración Post Cuántica de Cardano | CH 3 Dic 2026",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/spanish-dubbing-una-hoja-de-ruta-para-la-migracion-post-cuantica-de-cardano-ch-3-dic-2026/158724",
+      "date": "2026-12-05T13:45:52.700Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": ":es: SPANSK DUBBING En färdplan för Cardanos postkvantumlära migration | CH 3 dec 2026",
+      "summary_sv": "",
+      "_title_sha": "9337ef6bd4d8",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158718",
       "source": "Cardano Forum",
@@ -37,7 +51,7 @@
       "url": "https://forum.cardano.org/t/what-does-quantum-resistant-cover-in-keri-veridian/158711",
       "date": "2026-12-04T18:59:44.834Z",
       "score": 0,
-      "comments": 0,
+      "comments": 1,
       "title_sv": "Vad omfattas av \"kvantsäker\" i KERI/Veridian?",
       "summary_sv": "",
       "_title_sha": "903e9ac6b358",
@@ -97,20 +111,6 @@
       "title_sv": ":es: SPANSK DUBBNING Svar från Midnight och Cardano på NSA-anklagelsen | CH 2 dec 2026 (DEL 2 AV 2)",
       "summary_sv": "",
       "_title_sha": "0f3ed026e73a",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158692",
-      "source": "Cardano Forum",
-      "title_en": ":es: SPANISH DUBBING Respuesta de Midnight y Cardano al Anuncio de NSA | CH 2 Dic 2026 (PARTE 1 DE 2)",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/spanish-dubbing-respuesta-de-midnight-y-cardano-al-anuncio-de-nsa-ch-2-dic-2026-parte-1-de-2/158692",
-      "date": "2026-12-03T23:32:44.380Z",
-      "score": 1,
-      "comments": 1,
-      "title_sv": ":es: SPANSK DUBBNING Svar från Midnight och Cardano på NSA-anklagelsen | CH 2 Dec 2026 (DEL 1 AV 2)",
-      "summary_sv": "",
-      "_title_sha": "7aacea38dd4d",
       "_summary_sha": ""
     },
     {
