@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-06T03:53:46.892Z",
+  "fetched_at": "2026-12-06T13:15:24.420Z",
   "items": [
+    {
+      "id": "forum:158733",
+      "source": "Cardano Forum",
+      "title_en": ":es: SPANISH DUBBING Cardano Post Cuántico | CH 4 Dic 2026",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/spanish-dubbing-cardano-post-cuantico-ch-4-dic-2026/158733",
+      "date": "2026-12-06T12:58:43.195Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": ":es: SPANSK DUBBNING Cardano Post-Quantum | CH 4 Dec 2026",
+      "summary_sv": "",
+      "_title_sha": "21a67fd2d6eb",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158729",
       "source": "Cardano Forum",
@@ -50,7 +64,7 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/mcp-server-for-ai-agents-and-a-public-x402-facilitator-on-cardano-mainnet/158718",
       "date": "2026-12-04T22:35:35.395Z",
-      "score": 0,
+      "score": 2,
       "comments": 0,
       "title_sv": "MCP-server för AI-agenter och en offentlig x402-facilitator på Cardano mainnet",
       "summary_sv": "",
@@ -92,25 +106,11 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/governance-hour-15-deep-dive-into-cardano-global-events-2027-proposal-09-december/158707",
       "date": "2026-12-04T13:28:37.026Z",
-      "score": 4,
-      "comments": 1,
+      "score": 5,
+      "comments": 2,
       "title_sv": "Governance Hour #15: Djupdykning i Cardano Global Events 2027-propositionen (09 december)",
       "summary_sv": "",
       "_title_sha": "12c9787dbbcb",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158701",
-      "source": "Cardano Forum",
-      "title_en": "🇨🇩 Cardano en RDC : Une opportunité d'apprendre, de comprendre et de construire l'avenir du Web3",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano-en-rdc-une-opportunite-dapprendre-de-comprendre-et-de-construire-lavenir-du-web3/158701",
-      "date": "2026-12-04T13:03:06.880Z",
-      "score": 2,
-      "comments": 0,
-      "title_sv": "🇨🇩 Cardano och RDC: En möjlighet att lära sig, förstå och bygga framtidens Web3",
-      "summary_sv": "",
-      "_title_sha": "05e90bce28c1",
       "_summary_sha": ""
     },
     {
