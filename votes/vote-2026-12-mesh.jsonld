@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "EN — iFly (SWADA) votes YES on Mesh SDK Maintenance 2026.\nNo interest to declare: nothing I run or build uses Mesh. My own Cardano project uses a different library.\nWhy yes: the treasury should make it easier to build on Cardano, and keeping a widely used toolkit working through every protocol change does exactly that. By the proposal's own count 889 projects on GitHub depend on Mesh, and the team kept it running through the PV11 hard fork without funding. This pays for a year of work that is already done and can be checked in public, at 600,000 ada for five maintainers. That is the right order: deliver first, get paid after.\nReservations: there is no budget for an independent audit, and a Constitutional Committee member has voted no on that ground. The wallet that receives the money is controlled by the team itself. Both should be fixed in the 2027 proposal: an independent reviewer and at least one outside signer on payments. My yes covers 2026 only. Each coming year has to earn its own vote.\nSV — iFly (SWADA) röstar JA på Mesh SDK-underhåll 2026.\nInget intresse att redovisa: inget jag driver eller bygger använder Mesh. Mitt eget Cardano-projekt använder ett annat bibliotek.\nVarför ja: statskassan ska göra det lättare att bygga på Cardano, och att hålla ett flitigt använt verktyg fungerande genom varje protokolländring gör precis det. Enligt förslagets egen räkning bygger 889 projekt på GitHub på Mesh, och teamet höll det igång genom hard forken PV11 utan finansiering. Det här betalar för ett års arbete som redan är gjort och som går att kontrollera öppet, 600 000 ada för fem underhållare. Det är rätt ordning: leverera först, få betalt sedan.\nReservationer: det finns ingen budget för oberoende revision, och en ledamot i konstitutionsutskottet har röstat nej av det skälet. Plånboken som tar emot pengarna kontrolleras av teamet självt. Båda sakerna bör rättas i förslaget för 2027: en oberoende granskare och minst en utomstående som skriver under utbetalningar. Mitt ja gäller bara 2026. Varje kommande år får förtjäna sin egen röst."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
