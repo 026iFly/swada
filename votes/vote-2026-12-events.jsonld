@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "EN — iFly (SWADA) votes NO on Cardano Global Events 2027.\nI like the Cardano Foundation and I want Cardano to be visible. This is a no to the price, not to the people.\nDeclared interest: I build on Cardano myself, so the alternative I suggest below could benefit me.\nThe numbers: the last events programme cost 6 million ada and reported 8,191 booth contacts, about 733 ada each. This one asks for 25 million ada with a target of 9,520, about 2,626 ada each. That is 3.6 times more ada for every person who stops at a booth. The budget also assumes 0.20 dollars per ada. At today's price of about 0.125 the withdrawal covers roughly 60% of the plan, so the treasury would pay in full for a programme that gets cut. And the whole amount is paid up front, before the 2027 budget process has decided what marketing should cost.\nWhat I would rather pay for: people who build. A small payment to teams with something live on mainnet does more for adoption than someone saying hello at a trade fair, and it is paid after delivery. That is why I voted yes on Mesh today.\nI would support a smaller version: a handful of the strongest events, funded half a year at a time, inside the new budget process, and measured on what gets built and used afterwards rather than on the number of contacts.\nSV — iFly (SWADA) röstar NEJ på Cardano Global Events 2027.\nJag gillar Cardano Foundation och jag vill att Cardano ska synas. Det här är ett nej till priset, inte till människorna.\nRedovisat intresse: jag bygger själv på Cardano, så alternativet jag föreslår nedan skulle kunna gynna mig.\nSiffrorna: det förra eventprogrammet kostade 6 miljoner ada och redovisade 8 191 monterkontakter, ungefär 733 ada styck. Det här begär 25 miljoner ada med målet 9 520, ungefär 2 626 ada styck. Det är 3,6 gånger fler ada för varje person som stannar vid en monter. Budgeten räknar dessutom med 0,20 dollar per ada. Med dagens kurs på cirka 0,125 täcker uttaget ungefär 60 % av planen, så statskassan skulle betala fullt för ett program som skärs ned. Och hela beloppet betalas i förskott, innan budgetprocessen för 2027 har avgjort vad marknadsföring får kosta.\nDet jag hellre betalar för: de som bygger. En liten ersättning till team som har något i drift på mainnet gör mer för användningen än att någon säger hej på en mässa, och den betalas efter leverans. Därför röstade jag ja på Mesh i dag.\nJag skulle stödja en mindre version: en handfull av de starkaste eventen, finansierade ett halvår i taget, inom den nya budgetprocessen, och mätta på vad som byggs och används efteråt i stället för på antal kontakter."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
