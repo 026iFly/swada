@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "EN — iFly (SWADA) votes NO on the Republic integration.\nIn plain words: this is a lot of treasury money for a private company to add Cardano to its own product and earn more from it. If the integration makes commercial sense, Republic can pay for it, or at least share the cost. The proposal names no contribution of its own.\nWhat is missing: no issuer is named, there are no targets for assets issued or users, and delivery is shown through recorded demonstrations. 600,000 ada is paid at the start for 'team setup' with nothing delivered.\nThe price assumption needs fixing too. The budget is 312,000 dollars, but it is converted at 0.10 dollars per ada, which inflates the ada amount. At today's price of about 0.125 that is roughly 600,000 ada more than the budget needs. The on-chain text says any surplus is returned. The full proposal it links to answers 'No' to the question whether any funds will be returned to the treasury. Both cannot be true.\nWhat would change my vote: a named issuer and a pilot on mainnet, payment tied to real issuance instead of demonstrations, a contribution from Republic, and one clear rule for returning surplus.\nSV — iFly (SWADA) röstar NEJ på Republic-integrationen.\nRakt på sak: det här är mycket pengar ur statskassan för att ett privat bolag ska lägga till Cardano i sin egen produkt och tjäna mer på den. Om integrationen är kommersiellt vettig kan Republic betala den själv, eller åtminstone dela kostnaden. Förslaget nämner ingen egen insats.\nDet som saknas: ingen emittent är namngiven, det finns inga mål för utgivna tillgångar eller användare, och leveransen visas genom inspelade demonstrationer. 600 000 ada betalas vid start för 'team setup' utan att något levererats.\nKursantagandet behöver också rättas. Budgeten är 312 000 dollar, men den räknas om efter 0,10 dollar per ada, vilket blåser upp ada-beloppet. Med dagens kurs på cirka 0,125 är det ungefär 600 000 ada mer än budgeten kräver. Texten på kedjan säger att överskott återförs. Det fullständiga förslaget som den länkar till svarar 'No' på frågan om några medel återförs till statskassan. Båda kan inte stämma.\nDet som skulle ändra min röst: en namngiven emittent och en pilot på mainnet, betalning knuten till verklig utgivning i stället för demonstrationer, en egen insats från Republic och en tydlig regel för hur överskott återförs."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
