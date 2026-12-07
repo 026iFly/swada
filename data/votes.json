@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T03:20:30.695Z",
+  "fetched_at": "2026-12-07T15:01:58.276Z",
   "items": [
     {
       "id": "gov:gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt",
@@ -18,7 +18,7 @@
         "block_time": "2026-12-06T11:55:45.000Z",
         "rationale_sv": "iFly (SWADA) röstar NEJ på Republic-integrationen.\nRakt på sak: det här är mycket pengar ur statskassan för att ett privat bolag ska lägga till Cardano i sin egen produkt och tjäna mer på den. Om integrationen är kommersiellt vettig kan Republic betala den själv, eller åtminstone dela kostnaden. Förslaget nämner ingen egen insats.\nDet som saknas: ingen emittent är namngiven, det finns inga mål för utgivna tillgångar eller användare, och leveransen visas genom inspelade demonstrationer. 600 000 ada betalas vid start för 'team setup' utan att något levererats.\nKursantagandet behöver också rättas. Budgeten är 312 000 dollar, men den räknas om efter 0,10 dollar per ada, vilket blåser upp ada-beloppet. Med dagens kurs på cirka 0,125 är det ungefär 600 000 ada mer än budgeten kräver. Texten på kedjan säger att överskott återförs. Det fullständiga förslaget som den länkar till svarar 'No' på frågan om några medel återförs till statskassan. Båda kan inte stämma.\nDet som skulle ändra min röst: en namngiven emittent och en pilot på mainnet, betalning knuten till verklig utgivning i stället för demonstrationer, en egen insats från Republic och en tydlig regel för hur överskott återförs."
       },
-      "title_sv": "",
+      "title_sv": "TreasuryWithdrawals-förslag",
       "summary_sv": "",
       "_title_sha": "e881a7cf9210",
       "_summary_sha": ""
@@ -40,7 +40,7 @@
         "block_time": "2026-12-06T11:52:29.000Z",
         "rationale_sv": "iFly (SWADA) röstar JA på ett kvartal till för Mithril.\nVarför ja: Mithril gör att vem som helst kan starta en Cardano-nod från ett certifierat ögonblicksavtryck på minuter i stället för att synka i över ett dygn. För en liten operatör är det en verklig förbättring: en snabbare väg tillbaka efter ett haveri och en lägre tröskel för nya operatörer. Det är i drift i dag, begäran gäller ett enda kvartal, och pengarna ligger i Intersects kontrakt på kedjan och betalas ut per milstolpe med en utomstående granskare.\nMin största reservation är deltagandet. Enligt aggregatorns egna siffror signerar 228 av 2 663 pooler, med 17,7 % av staken, och SWADA är inte en av dem. Signering är obetald, och förslaget har ingen plan för att ändra på det. Månadskostnaden är 22 % högre än i förra anslaget och ungefär två tredjedelar går till nya funktioner snarare än underhåll.\nInför nästa begäran vill jag se en kostnadssatt plan för 2027, ett mål för hur stor andel av staken som ska signera, och vad operatörer får för att delta. Det här kvartalet är en bro. Den längre planen måste svara på de frågorna."
       },
-      "title_sv": "",
+      "title_sv": "TreasuryWithdrawals-förslag",
       "summary_sv": "",
       "_title_sha": "e881a7cf9210",
       "_summary_sha": ""
@@ -62,7 +62,7 @@
         "block_time": "2026-12-06T11:49:56.000Z",
         "rationale_sv": "iFly (SWADA) röstar NEJ på Cardano Global Events 2027.\nJag gillar Cardano Foundation och jag vill att Cardano ska synas. Det här är ett nej till priset, inte till människorna.\nSiffrorna: det förra eventprogrammet kostade 6 miljoner ada och redovisade 8 191 monterkontakter, ungefär 733 ada styck. Det här begär 25 miljoner ada med målet 9 520, ungefär 2 626 ada styck. Det är 3,6 gånger fler ada för varje person som stannar vid en monter. Budgeten räknar dessutom med 0,20 dollar per ada. Med dagens kurs på cirka 0,125 täcker uttaget ungefär 60 % av planen, så statskassan skulle betala fullt för ett program som skärs ned. Och hela beloppet betalas i förskott, innan budgetprocessen för 2027 har avgjort vad marknadsföring får kosta.\nDet jag hellre betalar för: de som bygger. En liten ersättning till team som har något i drift på mainnet gör mer för användningen än att någon säger hej på en mässa, och den betalas efter leverans. Därför röstade jag ja på Mesh i dag.\nJag skulle stödja en mindre version: en handfull av de starkaste eventen, finansierade ett halvår i taget, inom den nya budgetprocessen, och mätta på vad som byggs och används efteråt i stället för på antal kontakter."
       },
-      "title_sv": "",
+      "title_sv": "TreasuryWithdrawals-förslag",
       "summary_sv": "",
       "_title_sha": "e881a7cf9210",
       "_summary_sha": ""
@@ -84,7 +84,7 @@
         "block_time": "2026-12-06T11:47:14.000Z",
         "rationale_sv": "iFly (SWADA) röstar JA på Mesh SDK-underhåll 2026.\nVarför ja: statskassan ska göra det lättare att bygga på Cardano, och att hålla ett flitigt använt verktyg fungerande genom varje protokolländring gör precis det. Enligt förslagets egen räkning bygger 889 projekt på GitHub på Mesh, och teamet höll det igång genom hard forken PV11 utan finansiering. Det här betalar för ett års arbete som redan är gjort och som går att kontrollera öppet, 600 000 ada för fem underhållare. Det är rätt ordning: leverera först, få betalt sedan.\nReservationer: det finns ingen budget för oberoende revision, och en ledamot i konstitutionsutskottet har röstat nej av det skälet. Plånboken som tar emot pengarna kontrolleras av teamet självt. Båda sakerna bör rättas i förslaget för 2027: en oberoende granskare och minst en utomstående som skriver under utbetalningar. Mitt ja gäller bara 2026. Varje kommande år får förtjäna sin egen röst."
       },
-      "title_sv": "",
+      "title_sv": "TreasuryWithdrawals-förslag",
       "summary_sv": "",
       "_title_sha": "e881a7cf9210",
       "_summary_sha": ""
@@ -557,8 +557,8 @@
       "type": "TreasuryWithdrawals",
       "proposed_epoch": 607,
       "expiration_epoch": 614,
-      "title_en": "Cardano DeFi Liquidity Budget - Withdrawal 1",
-      "summary_en": "As outline in the DeFi Liquidity Budget Info Action, this first withdrawal action requests 500,000 ADA from the Cardano Treasury to establish the legal framework and smart contract infrastructure required for the Stablecoin DeFi Liquidity Budget as approved by the Cardano Community. This withdrawal covers three critical components: (1) establishment of a Cayman Islands Foundation Company as the legal vehicle for fund management, (2) development of the administrating smart contract and user interfaces, and (3) comprehensive security audit of the smart contract system.\n\nAll funds will be initially received by an Amaru contract administered by the 9-person Interim Committee with a 5-of-9 multisignature requirement. Funds will be disbursed to service providers upon completion of agreed milestones as detailed in this proposal.",
+      "title_en": "TreasuryWithdrawals proposal",
+      "summary_en": "",
       "url": "https://gov.tools/governance_actions/gov_action1fvgw27fjpr9c7g582mszzyez0jgkqgjgatzdnyngrg8wwc9kcn3qqxtz8r7",
       "block_time": "2026-01-15T03:32:00.000Z",
       "deposit_ada": 100000,
@@ -570,7 +570,7 @@
       },
       "title_sv": "TreasuryWithdrawals-förslag",
       "summary_sv": "Som framställs i DeFi Liquidity Budget Info Action begär denna första uttagsåtgärd 500 000 ADA från Cardano Treasury för att etablera rättslig ram och smart contract-infrastruktur som krävs för Stablecoin DeFi Liquidity Budget, som godkänts av Cardano Community. Detta uttag täcker tre kritiska komponenter: (1) upprättande av en Cayman Islands Foundation Company som det juridiska fordonet för fondsförvaltning, (2) utveckling av den administrerande smart contracten och användargränssnitten, och (3) omfattande säkerhetsrevision av smart contract-systemet.\n\nAlla medel kommer initialt att mottas av ett Amaru-kontrakt som administreras av Interim Committee med 9 personer och en multisignatur-uppsättning 5 av 9. Medlen kommer att utbetalas till tjänsteleverantörer vid slutförande av överenskomna milstolpar enligt detaljerna i detta förslag.",
-      "_title_sha": "254b4b7ec8c2",
+      "_title_sha": "e881a7cf9210",
       "_summary_sha": "07c202332723"
     },
     {
