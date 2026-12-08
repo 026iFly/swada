@@ -1,6 +1,34 @@
 {
-  "fetched_at": "2026-12-07T15:01:50.055Z",
+  "fetched_at": "2026-12-08T04:14:46.743Z",
   "items": [
+    {
+      "id": "forum:158768",
+      "source": "Cardano Forum",
+      "title_en": "Why some of your ADA looks \"locked\" when you hold Cardano native tokens",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/why-some-of-your-ada-looks-locked-when-you-hold-cardano-native-tokens/158768",
+      "date": "2026-12-08T02:05:12.169Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Varför en del av dina ADA ser \"låsta\" ut när du innehar Cardanos inhemska token",
+      "summary_sv": "",
+      "_title_sha": "f54e6b231004",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:158764",
+      "source": "Cardano Forum",
+      "title_en": "Ambassador Stories, Journal #53 LaPetiteADA",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/ambassador-stories-journal-53-lapetiteada/158764",
+      "date": "2026-12-07T16:34:50.156Z",
+      "score": 1,
+      "comments": 1,
+      "title_sv": "Ambassador Stories, Journal #53 LaPetiteADA",
+      "summary_sv": "",
+      "_title_sha": "4e214efb6bf1",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158763",
       "source": "Cardano Forum",
@@ -8,8 +36,8 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/cardano-hebdo-009-cardano-en-mouvement-cap-sur-2027-periode-30-novembre-6-decembre-2026-comprendre-l-ecosysteme-une-semaine-a-la-fois/158763",
       "date": "2026-12-07T14:29:07.935Z",
-      "score": 0,
-      "comments": 0,
+      "score": 1,
+      "comments": 1,
       "title_sv": "CARDANO HEBDO #009 🇫🇷 Cardano i rörelse: mot 2027 Period: 30 november – 6 december 2026 Förstå ekosystemet, en vecka i taget",
       "summary_sv": "",
       "_title_sha": "36df7336a6db",
@@ -83,34 +111,6 @@
       "title_sv": "Cardano: de framsteg i ekosystemet att hålla utkik efter denna vecka",
       "summary_sv": "",
       "_title_sha": "6e60f035c4fd",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158741",
-      "source": "Cardano Forum",
-      "title_en": "Introducing [NLANE] Nightlane Pool",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/introducing-nlane-nightlane-pool/158741",
-      "date": "2026-12-06T16:35:13.420Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Introducing [NLANE] Nightlane Pool",
-      "summary_sv": "",
-      "_title_sha": "552cb29751b5",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158737",
-      "source": "Cardano Forum",
-      "title_en": "My Introduction: Jonas from DR Congo",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/my-introduction-jonas-from-dr-congo/158737",
-      "date": "2026-12-06T16:12:53.403Z",
-      "score": 2,
-      "comments": 0,
-      "title_sv": "Min introduktion: Jonas från Kongo-Kinshasa",
-      "summary_sv": "",
-      "_title_sha": "1d00df7a82c3",
       "_summary_sha": ""
     },
     {
