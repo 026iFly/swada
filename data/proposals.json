@@ -1,6 +1,22 @@
 {
-  "fetched_at": "2026-12-10T06:45:40.091Z",
+  "fetched_at": "2026-12-10T23:58:07.225Z",
   "items": [
+    {
+      "id": "gov:gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
+      "proposal_id": "gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
+      "type": "InfoAction",
+      "proposed_epoch": 672,
+      "expiration_epoch": 679,
+      "title_en": "InfoAction proposal",
+      "summary_en": "",
+      "url": "https://gov.tools/governance_actions/gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
+      "block_time": "2026-12-10T17:59:28.000Z",
+      "deposit_ada": 100000,
+      "title_sv": "InfoAction-förslag",
+      "summary_sv": "",
+      "_title_sha": "02ddf83a1589",
+      "_summary_sha": ""
+    },
     {
       "id": "gov:gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr",
       "proposal_id": "gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr",

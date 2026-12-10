@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T06:45:44.478Z",
+  "fetched_at": "2026-12-10T23:58:16.138Z",
   "summary": {
     "pool_id_bech32": "pool1t9ckjy949dk97prfs6any8xdjyq9du6prnplx06n4fcn5jgukhc",
     "active_stake": "126403684088",
@@ -9,10 +9,10 @@
     "live_saturation": 0.16,
     "block_count": 11,
     "op_cert_counter": 2,
-    "sigma": 0.000005864987699686817,
+    "sigma": 0.000005906067954523704,
     "pool_status": "registered"
   },
-  "current_epoch": 672,
+  "current_epoch": 673,
   "recent_blocks": [
     {
       "epoch_no": 658,
@@ -46,6 +46,20 @@
     }
   ],
   "epochs": [
+    {
+      "epoch_no": 671,
+      "active_stake": "126403684088",
+      "active_stake_pct": 0.0005867854859858626,
+      "saturation_pct": 0.16,
+      "block_cnt": 0,
+      "delegator_cnt": 7,
+      "margin": 0.01,
+      "fixed_cost": "170000000",
+      "pool_fees": "0",
+      "deleg_rewards": "0",
+      "member_rewards": "0",
+      "epoch_ros": 0
+    },
     {
       "epoch_no": 670,
       "active_stake": "126403684088",
@@ -162,20 +176,6 @@
       "epoch_no": 662,
       "active_stake": "126403684088",
       "active_stake_pct": 0.0005908944718070059,
-      "saturation_pct": 0.16,
-      "block_cnt": 0,
-      "delegator_cnt": 7,
-      "margin": 0.01,
-      "fixed_cost": "170000000",
-      "pool_fees": "0",
-      "deleg_rewards": "0",
-      "member_rewards": "0",
-      "epoch_ros": 0
-    },
-    {
-      "epoch_no": 661,
-      "active_stake": "126403684088",
-      "active_stake_pct": 0.0005944506176360808,
       "saturation_pct": 0.16,
       "block_cnt": 0,
       "delegator_cnt": 7,
