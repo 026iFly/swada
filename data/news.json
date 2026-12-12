@@ -1,6 +1,48 @@
 {
-  "fetched_at": "2026-12-11T14:53:30.470Z",
+  "fetched_at": "2026-12-12T07:36:58.655Z",
   "items": [
+    {
+      "id": "forum:158854",
+      "source": "Cardano Forum",
+      "title_en": "Hello from Goma, DRC 👋",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/hello-from-goma-drc/158854",
+      "date": "2026-12-11T19:54:09.467Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Hälsningar från Goma, Kongo 👋",
+      "summary_sv": "",
+      "_title_sha": "9c13f0f3c9f3",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:158853",
+      "source": "Cardano Forum",
+      "title_en": "Hello from goma, DRC",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/hello-from-goma-drc/158853",
+      "date": "2026-12-11T19:39:17.580Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Hälsningar från goma, Kongo (DRC)",
+      "summary_sv": "",
+      "_title_sha": "6914ce70bc2f",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:158842",
+      "source": "Cardano Forum",
+      "title_en": "Can AI Agents and Blockchain Work Together to Make Business Operations More Trustworthy?",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/can-ai-agents-and-blockchain-work-together-to-make-business-operations-more-trustworthy/158842",
+      "date": "2026-12-11T13:58:55.963Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Kan AI-agenter och blockchain samspela för att göra affärsverksamhet mer tillförlitlig?",
+      "summary_sv": "",
+      "_title_sha": "4133aaefa29a",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158838",
       "source": "Cardano Forum",
@@ -69,48 +111,6 @@
       "title_sv": "2027 Amaru Cardano-förslag – Utkast för framtida treasury-uttag",
       "summary_sv": "",
       "_title_sha": "f7f325c9d34c",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158826",
-      "source": "Cardano Forum",
-      "title_en": "Blockfrost IPFS closes December 30: how to move your pins without changing CIDs",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/blockfrost-ipfs-closes-december-30-how-to-move-your-pins-without-changing-cids/158826",
-      "date": "2026-12-10T12:32:39.037Z",
-      "score": 1,
-      "comments": 0,
-      "title_sv": "Blockfrost IPFS stänger den 30 december: så flyttar du dina pins utan att ändra CIDs",
-      "summary_sv": "",
-      "_title_sha": "ab97e0c74db8",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158824",
-      "source": "Cardano Forum",
-      "title_en": ":es: SPANISH DUBBING Aviso de Seguridad de Intersect | CH 9 Dic 2026",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/spanish-dubbing-aviso-de-seguridad-de-intersect-ch-9-dic-2026/158824",
-      "date": "2026-12-10T12:04:41.828Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": ":es: Spansk dubning Säkerhetsmeddelande från Intersect | CH 9 dec 2026",
-      "summary_sv": "",
-      "_title_sha": "80898cb46258",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158823",
-      "source": "Cardano Forum",
-      "title_en": "Ratify Weekly #7: Republic's ceiling falls below 67%; Mesh SDK passes 50% Yes",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/ratify-weekly-7-republics-ceiling-falls-below-67-mesh-sdk-passes-50-yes/158823",
-      "date": "2026-12-10T09:53:52.669Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Ratifiering Vecka 7: Republics tak sjunker under 67 %; Mesh SDK passerar 50 % Ja",
-      "summary_sv": "",
-      "_title_sha": "670be09319e7",
       "_summary_sha": ""
     },
     {
