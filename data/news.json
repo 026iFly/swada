@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-12T23:58:04.581Z",
+  "fetched_at": "2026-12-13T13:11:34.595Z",
   "items": [
+    {
+      "id": "forum:158884",
+      "source": "Cardano Forum",
+      "title_en": ":es: SPANISH DUBBING Dibujar Círculos y el NCL | CH 11 Dic 2026",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/spanish-dubbing-dibujar-circulos-y-el-ncl-ch-11-dic-2026/158884",
+      "date": "2026-12-13T04:08:14.032Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": ":es: Spansk dubning Rita cirklar och NCL | CH 11 Dec 2026",
+      "summary_sv": "",
+      "_title_sha": "c944123c5cde",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158878",
       "source": "Cardano Forum",
@@ -8,7 +22,7 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/hello-from-goma-drcongo/158878",
       "date": "2026-12-12T19:16:52.529Z",
-      "score": 0,
+      "score": 2,
       "comments": 1,
       "title_sv": "Hej, från Goma i Kongo-Brazzaville.\n\nHmm, actually — Goma is in the Democratic Republic of the Congo (Kongo-Brazzaville is a different country). Let me correct that:\n\nHej, från Goma, Kongo-Brazzaville... nej, rättelse: Hej, från Goma, Kongo-Folkrepubliken.\n\nHär är den korrekta översättningen:\n\nHej, från Goma, Kongo-Folkrepubliken.",
       "summary_sv": "",
@@ -27,6 +41,20 @@
       "title_sv": "SeatLock: Escrow smart contracts för tillförlitliga evenemang på Cardano (Cardano DevX Hackathon 2026)",
       "summary_sv": "",
       "_title_sha": "b454e5fa10f8",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:158873",
+      "source": "Cardano Forum",
+      "title_en": "Title: Hello everyone, I'm David from Goma (DRC) 👋",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/title-hello-everyone-im-david-from-goma-drc/158873",
+      "date": "2026-12-12T17:42:24.503Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Titel: Hej alla, jag är David från Goma (Kongo-Brazzaville) 👋",
+      "summary_sv": "",
+      "_title_sha": "c8bc4886c515",
       "_summary_sha": ""
     },
     {
@@ -58,6 +86,20 @@
       "_summary_sha": ""
     },
     {
+      "id": "forum:158868",
+      "source": "Cardano Forum",
+      "title_en": "LES VISIONNAIRES : Un guichet unique numérique et un paiement progressif pour les commerçants de Goma, et la place éventuelle de Cardano",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/les-visionnaires-un-guichet-unique-numerique-et-un-paiement-progressif-pour-les-commercants-de-goma-et-la-place-eventuelle-de-cardano/158868",
+      "date": "2026-12-12T14:31:50.630Z",
+      "score": 6,
+      "comments": 3,
+      "title_sv": "DE VISIONÄRA: En enda digital plattform och successiv betalning för handlare i Goma, och Cardanos eventuella roll",
+      "summary_sv": "",
+      "_title_sha": "060740d291da",
+      "_summary_sha": ""
+    },
+    {
       "id": "forum:158866",
       "source": "Cardano Forum",
       "title_en": "Ma présentation au sein de Cardanno Forum",
@@ -69,48 +111,6 @@
       "title_sv": "Mitt presentationinlägg på Cardano Forum",
       "summary_sv": "",
       "_title_sha": "b6f9a8cdda7f",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158861",
-      "source": "Cardano Forum",
-      "title_en": "MON PREMIER PAS DANS CARDANO FORUM",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/mon-premier-pas-dans-cardano-forum/158861",
-      "date": "2026-12-12T11:42:53.287Z",
-      "score": 0,
-      "comments": 1,
-      "title_sv": "MINA FÖRSTA STEG I CARDANO FORUM",
-      "summary_sv": "",
-      "_title_sha": "80b108ab4cd2",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158854",
-      "source": "Cardano Forum",
-      "title_en": "Hello from Goma, DRC 👋",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/hello-from-goma-drc/158854",
-      "date": "2026-12-11T19:54:09.467Z",
-      "score": 3,
-      "comments": 2,
-      "title_sv": "Hälsningar från Goma, Kongo 👋",
-      "summary_sv": "",
-      "_title_sha": "9c13f0f3c9f3",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158853",
-      "source": "Cardano Forum",
-      "title_en": "Hello from goma, DRC",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/hello-from-goma-drc/158853",
-      "date": "2026-12-11T19:39:17.580Z",
-      "score": 1,
-      "comments": 1,
-      "title_sv": "Hälsningar från goma, Kongo (DRC)",
-      "summary_sv": "",
-      "_title_sha": "6914ce70bc2f",
       "_summary_sha": ""
     },
     {
