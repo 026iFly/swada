@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-13T13:11:34.595Z",
+  "fetched_at": "2026-12-14T04:58:04.424Z",
   "items": [
+    {
+      "id": "forum:158887",
+      "source": "Cardano Forum",
+      "title_en": "Tumaini Pass, sauvegarder et vérifier les documents scolaires en zone de conflit. Cardano est-il utile?",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/tumaini-pass-sauvegarder-et-verifier-les-documents-scolaires-en-zone-de-conflit-cardano-est-il-utile/158887",
+      "date": "2026-12-13T18:41:55.703Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Tumaini Pass, trygghetskopiering och verifiering av skolintyg i konfliktområden. Är Cardano användbart?",
+      "summary_sv": "",
+      "_title_sha": "da3d29695d31",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158884",
       "source": "Cardano Forum",
@@ -97,20 +111,6 @@
       "title_sv": "DE VISIONÄRA: En enda digital plattform och successiv betalning för handlare i Goma, och Cardanos eventuella roll",
       "summary_sv": "",
       "_title_sha": "060740d291da",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158866",
-      "source": "Cardano Forum",
-      "title_en": "Ma présentation au sein de Cardanno Forum",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/ma-presentation-au-sein-de-cardanno-forum/158866",
-      "date": "2026-12-12T13:05:46.883Z",
-      "score": 1,
-      "comments": 2,
-      "title_sv": "Mitt presentationinlägg på Cardano Forum",
-      "summary_sv": "",
-      "_title_sha": "b6f9a8cdda7f",
       "_summary_sha": ""
     },
     {
