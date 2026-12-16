@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-16T07:58:34.555Z",
+  "fetched_at": "2026-12-16T18:51:38.513Z",
   "items": [
+    {
+      "id": "forum:158971",
+      "source": "Cardano Forum",
+      "title_en": ":es: SPANISH DUBBING Más Círculos | CH 15 Dic 2026",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/spanish-dubbing-mas-circulos-ch-15-dic-2026/158971",
+      "date": "2026-12-16T13:37:33.061Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": ":es: SPANSK DUBBNING Fler Cirklar | KAP 15 Dec 2026",
+      "summary_sv": "",
+      "_title_sha": "1767481777cc",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158961",
       "source": "Cardano Forum",
@@ -36,8 +50,8 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/cardano-learning-research-goma-la-phase-de-recherche-est-terminee-place-aux-jury-et-latelier/158954",
       "date": "2026-12-15T23:41:05.745Z",
-      "score": 1,
-      "comments": 1,
+      "score": 4,
+      "comments": 2,
       "title_sv": "Cardano Learning & Research Goma: forskningsfasen är avslutad, nu är det dags för jury och workshop.",
       "summary_sv": "",
       "_title_sha": "2f9c46ea55c1",
@@ -50,7 +64,7 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/cardano-learning-research-in-goma-research-phase-complete-the-jury-takes-over/158953",
       "date": "2026-12-15T23:40:57.248Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "title_sv": "Cardano Learning & Research i Goma: Forskningsfasen slutförd, juryn tar över",
       "summary_sv": "",
@@ -78,8 +92,8 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/blockchain-et-mobile-money-un-modele-pour-suivre-et-securiser-les-paiements-des-enseignants-en-rdc-comment-la-blockchain-cardano-pourait-elle-contribuer-a-la-verification-independante-des-paiements-des-enseignants/158939",
       "date": "2026-12-15T15:29:25.117Z",
-      "score": 1,
-      "comments": 2,
+      "score": 14,
+      "comments": 10,
       "title_sv": "Blockchain och Mobile Money, en modell för att spåra och säkra utbetalningar till lärare i Kongo (DRC), hur skulle Cardano-blockchainen kunna bidra till oberoende verifiering av lärares löner?",
       "summary_sv": "",
       "_title_sha": "2759abd994b4",
@@ -97,20 +111,6 @@
       "title_sv": ":es: Spansk dubbningsverksamhet: Årsavslutning: Lite av allt | CH 14 dec 2026",
       "summary_sv": "",
       "_title_sha": "8fa66a0774b8",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158934",
-      "source": "Cardano Forum",
-      "title_en": "Free tool for small pools: ask for a slice, not a switch",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/free-tool-for-small-pools-ask-for-a-slice-not-a-switch/158934",
-      "date": "2026-12-15T08:46:14.752Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Gratis verktyg för små pools: begär en andel, inte en byte",
-      "summary_sv": "",
-      "_title_sha": "f3c9b3e02db9",
       "_summary_sha": ""
     },
     {
