@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-18T05:04:06.802Z",
+  "fetched_at": "2026-12-18T11:11:15.315Z",
   "items": [
+    {
+      "id": "forum:158997",
+      "source": "Cardano Forum",
+      "title_en": "Introducing Nikku.Dev | Blockchain Developer, Community Builder & Cardano Enthusiast from India 🇮🇳",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/introducing-nikku-dev-blockchain-developer-community-builder-cardano-enthusiast-from-india/158997",
+      "date": "2026-12-18T06:21:36.882Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Introducing Nikku.Dev | Blockchain-utvecklare, community builder och Cardano-entusiast från Indien 🇮🇳",
+      "summary_sv": "",
+      "_title_sha": "fdacbd1d9e09",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:158991",
       "source": "Cardano Forum",
@@ -8,7 +22,7 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/pcp-set-minpoolcost-to-0-and-minpoolmargin-to-7-0/158991",
       "date": "2026-12-17T18:07:49.630Z",
-      "score": 0,
+      "score": 1,
       "comments": 0,
       "title_sv": "PCP – Sätt minPoolCost till 0 och minPoolMargin till 7,0 %",
       "summary_sv": "",
@@ -97,20 +111,6 @@
       "title_sv": "Cardanos post-kvantroadmap: tidplan publicerad av IO den 15 december",
       "summary_sv": "",
       "_title_sha": "9e9609c65cc0",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158954",
-      "source": "Cardano Forum",
-      "title_en": "Cardano Learning & Research Goma : la phase de recherche est terminée, place aux jury et l'atelier.",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano-learning-research-goma-la-phase-de-recherche-est-terminee-place-aux-jury-et-latelier/158954",
-      "date": "2026-12-15T23:41:05.745Z",
-      "score": 6,
-      "comments": 2,
-      "title_sv": "Cardano Learning & Research Goma: forskningsfasen är avslutad, nu är det dags för jury och workshop.",
-      "summary_sv": "",
-      "_title_sha": "2f9c46ea55c1",
       "_summary_sha": ""
     },
     {
