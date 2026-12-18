@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-18T17:39:20.589Z",
+  "fetched_at": "2026-12-18T21:51:28.959Z",
   "items": [
+    {
+      "id": "forum:159027",
+      "source": "Cardano Forum",
+      "title_en": "From Andamio:🎄Happy holidays everyone",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/from-andamio-happy-holidays-everyone/159027",
+      "date": "2026-12-18T18:48:54.918Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Från Andamio:🎄Allamans en glad jul",
+      "summary_sv": "",
+      "_title_sha": "fcd66ce56d3b",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159025",
       "source": "Cardano Forum",
@@ -97,20 +111,6 @@
       "title_sv": "Ambassadörshistorier, Journal #54 Mohammed Mustapha Yakubu",
       "summary_sv": "",
       "_title_sha": "88e29e31282c",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158986",
-      "source": "Cardano Forum",
-      "title_en": "Ratify Weekly #8: Mesh SDK is ₳373M short of 67% with three days left",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/ratify-weekly-8-mesh-sdk-is-373m-short-of-67-with-three-days-left/158986",
-      "date": "2026-12-17T09:58:59.033Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Ratify vecka 8: Mesh SDK ligger ₳373M efter 67% med tre dagar kvar",
-      "summary_sv": "",
-      "_title_sha": "d9b191e0c331",
       "_summary_sha": ""
     },
     {
