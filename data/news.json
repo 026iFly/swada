@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-19T14:00:50.939Z",
+  "fetched_at": "2026-12-19T18:16:11.645Z",
   "items": [
+    {
+      "id": "forum:159062",
+      "source": "Cardano Forum",
+      "title_en": "CARDANO FROM OTHER POV: 12 SERIES COMPLETED",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-from-other-pov-12-series-completed/159062",
+      "date": "2026-12-19T17:13:01.535Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "CARDANO FRA ANNAT PERSPEKTIV: 12 AVSNUTNA AVSNITT",
+      "summary_sv": "",
+      "_title_sha": "490a13d31bff",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159061",
       "source": "Cardano Forum",
@@ -97,20 +111,6 @@
       "title_sv": "Introducing Nikku.Dev | Blockchain-utvecklare, community builder och Cardano-entusiast från Indien 🇮🇳",
       "summary_sv": "",
       "_title_sha": "fdacbd1d9e09",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158991",
-      "source": "Cardano Forum",
-      "title_en": "PCP – Set minPoolCost to 0 and minPoolMargin to 7.0%",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/pcp-set-minpoolcost-to-0-and-minpoolmargin-to-7-0/158991",
-      "date": "2026-12-17T18:07:49.630Z",
-      "score": 1,
-      "comments": 0,
-      "title_sv": "PCP – Sätt minPoolCost till 0 och minPoolMargin till 7,0 %",
-      "summary_sv": "",
-      "_title_sha": "a0a405c41ff3",
       "_summary_sha": ""
     },
     {
