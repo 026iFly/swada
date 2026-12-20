@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-20T06:07:16.432Z",
+  "fetched_at": "2026-12-20T12:01:03.902Z",
   "items": [
+    {
+      "id": "forum:159067",
+      "source": "Cardano Forum",
+      "title_en": "Cardano for Real World Adoption",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-for-real-world-adoption/159067",
+      "date": "2026-12-20T07:51:02.937Z",
+      "score": 1,
+      "comments": 0,
+      "title_sv": "Cardano för verklig adoption i praktiken",
+      "summary_sv": "",
+      "_title_sha": "cc56af6a0906",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159062",
       "source": "Cardano Forum",
@@ -97,20 +111,6 @@
       "title_sv": "Designa native DeFi-tokens på Cardano: policy locking, liquidity pools och uppgraderingar",
       "summary_sv": "",
       "_title_sha": "94ad8f5cd3d5",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:158997",
-      "source": "Cardano Forum",
-      "title_en": "Introducing Nikku.Dev | Blockchain Developer, Community Builder & Cardano Enthusiast from India 🇮🇳",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/introducing-nikku-dev-blockchain-developer-community-builder-cardano-enthusiast-from-india/158997",
-      "date": "2026-12-18T06:21:36.882Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Introducing Nikku.Dev | Blockchain-utvecklare, community builder och Cardano-entusiast från Indien 🇮🇳",
-      "summary_sv": "",
-      "_title_sha": "fdacbd1d9e09",
       "_summary_sha": ""
     },
     {
