@@ -1,6 +1,34 @@
 {
-  "fetched_at": "2026-12-21T01:08:40.551Z",
+  "fetched_at": "2026-12-21T08:44:36.078Z",
   "items": [
+    {
+      "id": "forum:159075",
+      "source": "Cardano Forum",
+      "title_en": "Cardano Weekly : Opportunités & Participation #10 | 21 décembre 2026",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-weekly-opportunites-participation-10-21-decembre-2026/159075",
+      "date": "2026-12-21T08:38:08.966Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Cardano Weekly : Möjligheter & Participation #10 | 21 december 2026",
+      "summary_sv": "",
+      "_title_sha": "fe7cda147a5d",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159074",
+      "source": "Cardano Forum",
+      "title_en": "Cardano Weekly: Opportunities & Participation #10",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-weekly-opportunities-participation-10/159074",
+      "date": "2026-12-21T08:27:44.113Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Cardano Weekly: Möjligheter & Delaktighet #10",
+      "summary_sv": "",
+      "_title_sha": "bb6fb8b8507c",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159070",
       "source": "Cardano Forum",
@@ -83,34 +111,6 @@
       "title_sv": ":es: Spansk dubning Uppdatering om Moonbit och Silverfire | CH 18 dec 2026",
       "summary_sv": "",
       "_title_sha": "1cf207d3a673",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159055",
-      "source": "Cardano Forum",
-      "title_en": "Rapport de suivi : Cardano Mini-Summit de Beni, évaluation, présence numérique et projet de hub physique",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/rapport-de-suivi-cardano-mini-summit-de-beni-evaluation-presence-numerique-et-projet-de-hub-physique/159055",
-      "date": "2026-12-19T08:09:35.921Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Uppföljningsrapport: Cardano Mini-Summit i Beni, utvärdering, digital närvaro och planerat fysiskt hubbkontor",
-      "summary_sv": "",
-      "_title_sha": "316223a9d579",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159027",
-      "source": "Cardano Forum",
-      "title_en": "From Andamio: Happy holidays everyone",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/from-andamio-happy-holidays-everyone/159027",
-      "date": "2026-12-18T18:48:54.918Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Från Andamio: Allas goda helger",
-      "summary_sv": "",
-      "_title_sha": "4fc11f16dce3",
       "_summary_sha": ""
     },
     {
