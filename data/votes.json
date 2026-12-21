@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T21:27:13.176Z",
+  "fetched_at": "2026-12-21T01:09:00.147Z",
   "items": [
     {
       "id": "gov:gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt",
@@ -56,7 +56,7 @@
       "url": "https://gov.tools/governance_actions/gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz",
       "block_time": "2026-11-16T15:15:16.000Z",
       "deposit_ada": 100000,
-      "status": "active",
+      "status": "expired",
       "ifly_vote": {
         "vote": "No",
         "block_time": "2026-12-06T11:49:56.000Z",
@@ -78,7 +78,7 @@
       "url": "https://gov.tools/governance_actions/gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux",
       "block_time": "2026-11-16T15:48:56.000Z",
       "deposit_ada": 100000,
-      "status": "active",
+      "status": "expired",
       "ifly_vote": {
         "vote": "Yes",
         "block_time": "2026-12-06T11:47:14.000Z",
