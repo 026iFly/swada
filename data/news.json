@@ -1,6 +1,34 @@
 {
-  "fetched_at": "2026-12-22T01:18:43.448Z",
+  "fetched_at": "2026-12-22T08:44:08.973Z",
   "items": [
+    {
+      "id": "forum:159104",
+      "source": "Cardano Forum",
+      "title_en": "Net Change Limit votes: does an active DRep's Abstain count in the \"active voting stake\"?",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/net-change-limit-votes-does-an-active-dreps-abstain-count-in-the-active-voting-stake/159104",
+      "date": "2026-12-22T06:30:46.920Z",
+      "score": 0,
+      "comments": 2,
+      "title_sv": "Net Change Limit-röster: räknar en aktiv DRep:s \"Abstain\" i den \"aktiva röstande stake\"?",
+      "summary_sv": "",
+      "_title_sha": "f74f633f64a0",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159102",
+      "source": "Cardano Forum",
+      "title_en": "Cardano 트레저리 거버넌스의 진화와 2027년 예산 논의",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-2027/159102",
+      "date": "2026-12-22T01:36:22.636Z",
+      "score": 0,
+      "comments": 1,
+      "title_sv": "Utvecklingen av Cardano treasury-governance och budgetdiskussionerna för 2027",
+      "summary_sv": "",
+      "_title_sha": "cb516c522b95",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159099",
       "source": "Cardano Forum",
@@ -83,34 +111,6 @@
       "title_sv": "26 nov 2026 | Parameter Committee Triweekly - mötesanteckningar",
       "summary_sv": "",
       "_title_sha": "f87fc750e41c",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159089",
-      "source": "Cardano Forum",
-      "title_en": "Sept 24, 2026 | Parameter Committee Triweekly - meeting notes",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/sept-24-2026-parameter-committee-triweekly-meeting-notes/159089",
-      "date": "2026-12-21T12:27:44.317Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "24 sep 2026 | Parameter Committee Triweekly - mötesanteckningar",
-      "summary_sv": "",
-      "_title_sha": "c466c9749d56",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159088",
-      "source": "Cardano Forum",
-      "title_en": "Oct 15, 2026 | Parameter Committee Triweekly - meeting notes",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/oct-15-2026-parameter-committee-triweekly-meeting-notes/159088",
-      "date": "2026-12-21T12:20:15.842Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "15 okt 2026 | Parameter Committee Triweekly - mötesanteckningar",
-      "summary_sv": "",
-      "_title_sha": "aeb794d8f856",
       "_summary_sha": ""
     },
     {
