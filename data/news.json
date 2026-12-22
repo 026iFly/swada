@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T08:44:08.973Z",
+  "fetched_at": "2026-12-22T16:38:34.537Z",
   "items": [
     {
       "id": "forum:159104",
@@ -41,20 +41,6 @@
       "title_sv": "Cardano Learning and Research i Goma, DR Kongo: Avslutat",
       "summary_sv": "",
       "_title_sha": "219a86ba02c2",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159098",
-      "source": "Cardano Forum",
-      "title_en": "AWS EC2 vs Dedicated VPS for Running Cardano Nodes in 2026?",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/aws-ec2-vs-dedicated-vps-for-running-cardano-nodes-in-2026/159098",
-      "date": "2026-12-21T15:29:15.223Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "AWS EC2 vs dedikerad VPS för drift av Cardano-noder 2026?",
-      "summary_sv": "",
-      "_title_sha": "84f74b1f1079",
       "_summary_sha": ""
     },
     {
@@ -111,6 +97,20 @@
       "title_sv": "26 nov 2026 | Parameter Committee Triweekly - mötesanteckningar",
       "summary_sv": "",
       "_title_sha": "f87fc750e41c",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159089",
+      "source": "Cardano Forum",
+      "title_en": "Sept 24, 2026 | Parameter Committee Triweekly - meeting notes",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/sept-24-2026-parameter-committee-triweekly-meeting-notes/159089",
+      "date": "2026-12-21T12:27:44.317Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "24 sep 2026 | Parameter Committee Triweekly - mötesanteckningar",
+      "summary_sv": "",
+      "_title_sha": "c466c9749d56",
       "_summary_sha": ""
     },
     {
