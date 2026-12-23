@@ -1,6 +1,22 @@
 {
-  "fetched_at": "2026-12-23T09:48:21.504Z",
+  "fetched_at": "2026-12-23T17:11:12.893Z",
   "items": [
+    {
+      "id": "gov:gov_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p",
+      "proposal_id": "gov_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p",
+      "type": "TreasuryWithdrawals",
+      "proposed_epoch": 675,
+      "expiration_epoch": 682,
+      "title_en": "REVISED PROPOSAL: Withdraw ₳1,917,224 for Mithril maintenance for Q1 2027.",
+      "summary_en": "The purpose of this proposal is to replace the previous proposal (Governance Action ID: `gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr`, amount: ₳2,317,500).\nAfter revised feedback from DReps, Teragone Factory requests ₳1,917,224 from the Cardano Treasury to fund one quarter, Q1 2027, of continued Mithril protocol maintenance, administered by Intersect.\nIn the unlikely case that both proposals are enacted, we will return the full amount of the proposal enacted second to the Treasury.\n\nThe quarter covers three milestones:\n\n* Ledger state certification (MVP): a new certificate type so any client can download and verify the Cardano ledger state.  \n* Debt reduction and maintenance: critical and high-severity bugs resolved, new Cardano node versions supported.  \n* Hosting of production and testing aggregators, SNARK provers, artifacts and Leios readiness.\n\nFor the removed milestones from the previous proposal they will be reviewed and validated within the longer-term roadmap being prepared with IOG.",
+      "url": "https://gov.tools/governance_actions/gov_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p",
+      "block_time": "2026-12-23T12:46:39.000Z",
+      "deposit_ada": 100000,
+      "title_sv": "REVIDERAT FÖRSLAG: Ta ut ₳1,917,224 för underhåll av Mithril för Q1 2027.",
+      "summary_sv": "Syftet med detta förslag är att ersätta det tidigare förslaget (Governance Action ID: `gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr`, belopp: ₳2,317,500).\nAfter revised feedback from DReps begär Teragone Factory ₳1,917,224 från Cardano Treasury för att finansiera ett kvartal, Q1 2027, av fortsatt underhåll av Mithril-protokollet, som förvaltas av Intersect.\nI det osannolika fall att båda förslagen antas kommer vi att återbetala hela beloppet i det förslag som antas sist till Treasury.\n\nKvartalet omfattar tre leveranser:\n\n* Certifiering av ledger state (MVP): en ny certifikatyp så att vilken klient som helst kan ladda ner och verifiera Cardanos ledger state. * Skuldreduktion och underhåll: buggar av kritisk och hög allvarlighetsgrad åtgärdade, nya Cardano node-versioner stöds.\n* Hosting av produktions- och testaggregatorer, SNARK-provers, artifacts samt Leios-redo.\n\nDe borttagna milestones från det tidigare förslaget kommer att granskas och valideras inom den längre tidshorisonten roadmap som tas fram tillsammans med IOG.",
+      "_title_sha": "d50e17885e12",
+      "_summary_sha": "9958941388e1"
+    },
     {
       "id": "gov:gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv",
       "proposal_id": "gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv",
