@@ -1,6 +1,48 @@
 {
-  "fetched_at": "2026-12-23T17:11:05.377Z",
+  "fetched_at": "2026-12-23T22:49:16.398Z",
   "items": [
+    {
+      "id": "forum:159138",
+      "source": "Cardano Forum",
+      "title_en": "Digest du 23 décembre : Sondage sur les forces et faiblesses de Cardano | CIP post-quantiques en examen | CAP-12 : les 3 Heads de la Constitution on-chain | EMURGO et Yoroi se désinscrivent comme DReps, et plus encore",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/digest-du-23-decembre-sondage-sur-les-forces-et-faiblesses-de-cardano-cip-post-quantiques-en-examen-cap-12-les-3-heads-de-la-constitution-on-chain-emurgo-et-yoroi-se-desinscrivent-comme-dreps-et-plus-encore/159138",
+      "date": "2026-12-23T21:15:09.926Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Digest den 23 december: Omröstning om Cardanos styrkor och svagheter | Kvant-CIP:er under granskning | CAP-12: de 3 Heads i on-chain-konstitutionen | EMURGO och Yoroi avgår som DReps, och mer därtill",
+      "summary_sv": "",
+      "_title_sha": "02683b2e2831",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159137",
+      "source": "Cardano Forum",
+      "title_en": "Incident de sécurité chez Intersect : ce qu'il faut savoir et comment se protéger",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/incident-de-securite-chez-intersect-ce-quil-faut-savoir-et-comment-se-proteger/159137",
+      "date": "2026-12-23T20:53:10.601Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Säkerhetsincident hos Intersect: vad du bör veta och hur du skyddar dig",
+      "summary_sv": "",
+      "_title_sha": "8c10b6288dd2",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159136",
+      "source": "Cardano Forum",
+      "title_en": "Digest ya tarehe 23 Desemba: Utafiti kuhusu nguvu na udhaifu wa Cardano | CIPs za Post-Quantum ziko kwenye mapitio | Katiba ya CAP-12 inaingia On-Chain | EMURGO na Yoroi wajiondoa kama DReps, na mengine mengi",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/digest-ya-tarehe-23-desemba-utafiti-kuhusu-nguvu-na-udhaifu-wa-cardano-cips-za-post-quantum-ziko-kwenye-mapitio-katiba-ya-cap-12-inaingia-on-chain-emurgo-na-yoroi-wajiondoa-kama-dreps-na-mengine-mengi/159136",
+      "date": "2026-12-23T17:53:58.566Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Digest den 23 december: Forskning om Cardanos styrkor och svagheter | Post-quantum-CIPs är under granskning | CAP-12-konstitutionen träder in on-chain | EMURGO och Yoroi drar sig tillbaka som DReps, och mer därtill",
+      "summary_sv": "",
+      "_title_sha": "0c328c2e8a4c",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159132",
       "source": "Cardano Forum",
@@ -69,48 +111,6 @@
       "title_sv": "Net Change Limit-röster: räknar en aktiv DRep:s \"Abstain\" i den \"aktiva röstande stake\"?",
       "summary_sv": "",
       "_title_sha": "f74f633f64a0",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159102",
-      "source": "Cardano Forum",
-      "title_en": "Cardano 트레저리 거버넌스의 진화와 2027년 예산 논의",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano-2027/159102",
-      "date": "2026-12-22T01:36:22.636Z",
-      "score": 0,
-      "comments": 1,
-      "title_sv": "Utvecklingen av Cardano treasury-governance och budgetdiskussionerna för 2027",
-      "summary_sv": "",
-      "_title_sha": "cb516c522b95",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159099",
-      "source": "Cardano Forum",
-      "title_en": "Cardano Learning and Research in Goma, DR Congo : Concluded",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano-learning-and-research-in-goma-dr-congo-concluded/159099",
-      "date": "2026-12-21T15:50:00.211Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Cardano Learning and Research i Goma, DR Kongo: Avslutat",
-      "summary_sv": "",
-      "_title_sha": "219a86ba02c2",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159094",
-      "source": "Cardano Forum",
-      "title_en": "A Few Dates to Keep in Mind Across the Cardano Ecosystem | December 21–27, 2026",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/a-few-dates-to-keep-in-mind-across-the-cardano-ecosystem-december-21-27-2026/159094",
-      "date": "2026-12-21T14:58:35.775Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Några datum att hålla i minnet inom Cardano-ekosystemet | 21–27 december 2026",
-      "summary_sv": "",
-      "_title_sha": "4394380acc65",
       "_summary_sha": ""
     },
     {
