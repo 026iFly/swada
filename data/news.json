@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-24T18:38:52.859Z",
+  "fetched_at": "2026-12-24T23:25:03.896Z",
   "items": [
+    {
+      "id": "forum:159154",
+      "source": "Cardano Forum",
+      "title_en": "A question about MRST-08 and Reverting Changes in version 11",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/a-question-about-mrst-08-and-reverting-changes-in-version-11/159154",
+      "date": "2026-12-24T18:52:42.381Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "En fråga om MRST-08 och ångra ändringar i version 11",
+      "summary_sv": "",
+      "_title_sha": "6009066dc548",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159150",
       "source": "Cardano Forum",
@@ -97,20 +111,6 @@
       "title_sv": "Digest 23 december: Undersökning om Cardanos styrkor och svagheter | Post-kvantiska CIPs under granskning | CAP-12:s konstitution på blockchain | EMURGO och Yoroi avregistreras som DReps, och mer",
       "summary_sv": "",
       "_title_sha": "7b59bdfde7b7",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159129",
-      "source": "Cardano Forum",
-      "title_en": "Help shape how Cardano is positioned. Survey open until 15 January",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/help-shape-how-cardano-is-positioned-survey-open-until-15-january/159129",
-      "date": "2026-12-23T12:03:03.888Z",
-      "score": 3,
-      "comments": 0,
-      "title_sv": "Hjälp till att forma hur Cardano positioneras. Undersökningen är öppen till och med 15 januari",
-      "summary_sv": "",
-      "_title_sha": "9ca05573fe94",
       "_summary_sha": ""
     },
     {
