@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T19:43:36.964Z",
+  "fetched_at": "2026-12-25T23:52:22.598Z",
   "items": [
     {
       "id": "gov:gov_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p",
@@ -7,14 +7,14 @@
       "type": "TreasuryWithdrawals",
       "proposed_epoch": 675,
       "expiration_epoch": 682,
-      "title_en": "TreasuryWithdrawals proposal",
-      "summary_en": "",
+      "title_en": "REVISED PROPOSAL: Withdraw ₳1,917,224 for Mithril maintenance for Q1 2027.",
+      "summary_en": "The purpose of this proposal is to replace the previous proposal (Governance Action ID: `gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr`, amount: ₳2,317,500).\nAfter revised feedback from DReps, Teragone Factory requests ₳1,917,224 from the Cardano Treasury to fund one quarter, Q1 2027, of continued Mithril protocol maintenance, administered by Intersect.\nIn the unlikely case that both proposals are enacted, we will return the full amount of the proposal enacted second to the Treasury.\n\nThe quarter covers three milestones:\n\n* Ledger state certification (MVP): a new certificate type so any client can download and verify the Cardano ledger state.  \n* Debt reduction and maintenance: critical and high-severity bugs resolved, new Cardano node versions supported.  \n* Hosting of production and testing aggregators, SNARK provers, artifacts and Leios readiness.\n\nFor the removed milestones from the previous proposal they will be reviewed and validated within the longer-term roadmap being prepared with IOG.",
       "url": "https://gov.tools/governance_actions/gov_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p",
       "block_time": "2026-12-23T12:46:39.000Z",
       "deposit_ada": 100000,
-      "title_sv": "TreasuryWithdrawals-förslag",
+      "title_sv": "REVIDERAT FÖRSLAG: Ta ut ₳1,917,224 för underhåll av Mithril för Q1 2027.",
       "summary_sv": "Syftet med detta förslag är att ersätta det tidigare förslaget (Governance Action ID: `gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr`, belopp: ₳2,317,500).\nAfter revised feedback from DReps begär Teragone Factory ₳1,917,224 från Cardano Treasury för att finansiera ett kvartal, Q1 2027, av fortsatt underhåll av Mithril-protokollet, som förvaltas av Intersect.\nI det osannolika fall att båda förslagen antas kommer vi att återbetala hela beloppet i det förslag som antas sist till Treasury.\n\nKvartalet omfattar tre leveranser:\n\n* Certifiering av ledger state (MVP): en ny certifikatyp så att vilken klient som helst kan ladda ner och verifiera Cardanos ledger state. * Skuldreduktion och underhåll: buggar av kritisk och hög allvarlighetsgrad åtgärdade, nya Cardano node-versioner stöds.\n* Hosting av produktions- och testaggregatorer, SNARK-provers, artifacts samt Leios-redo.\n\nDe borttagna milestones från det tidigare förslaget kommer att granskas och valideras inom den längre tidshorisonten roadmap som tas fram tillsammans med IOG.",
-      "_title_sha": "e881a7cf9210",
+      "_title_sha": "d50e17885e12",
       "_summary_sha": "9958941388e1"
     },
     {
@@ -23,14 +23,14 @@
       "type": "NewConstitution",
       "proposed_epoch": 675,
       "expiration_epoch": 682,
-      "title_en": "NewConstitution proposal",
-      "summary_en": "",
+      "title_en": "Update the Constitution and Guardrails Script for Dijkstra Era Parameters",
+      "summary_en": "Intersect, on behalf of its Technical Steering Committee, proposes to amend the Cardano Constitution and to replace the Guardrails Script, so that the protocol parameters that the Dijkstra hard fork (Protocol Version 12) introduces for Ouroboros Linear Leios, reference scripts and pool economics are named in Appendix I with guardrails and can be changed through on-chain governance.\n\n**What changes.** Appendix I and one item in Article III. The amendment:\n\n1. adds 15 new updatable protocol parameters, each with guardrails: nine for Ouroboros Linear Leios (CIP-0164), four for reference-script limits and pricing, `minPoolMargin` (CIP-0023) and `maxPledgeLeverage` (CIP-0050);\n2. amends four definitions and a small set of existing guardrails. Three existing parameters become more tightly constrained: `minFeeRefScriptCostPerByte` gains a floor of 15 lovelace per byte, `poolRetireMaxEpoch` can no longer be set to 0, and `minPoolCost` can go below 170 ada only with a positive `minPoolMargin`;\n3. adds item 5 to Article III, Section 1. In deciding whether a governance action is constitutional, the Constitutional Committee may consult, or commission analysis from, any party it considers relevant, and must publish that it did so. This applies to every governance action;\n4. replaces the Guardrails Script hash, for the first time, so that the script-checkable guardrails are enforced on-chain",
       "url": "https://gov.tools/governance_actions/gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv",
       "block_time": "2026-12-22T12:42:06.000Z",
       "deposit_ada": 100000,
-      "title_sv": "Förslag till ny konstitution",
+      "title_sv": "Uppdatera konstitutions- och Guardrails Script för Dijkstra-era-parametrar",
       "summary_sv": "Intersect, på uppdrag av sin Technical Steering Committee, föreslår en ändring av Cardano Constitution samt ersättning av Guardrails Script, så att de protokollparametrar som Dijkstra hard fork (Protocol Version 12) inför för Ouroboros Linear Leios, reference scripts och pool economics namnges i Appendix I med guardrails och kan ändras genom on-chain governance.\n\n**Vad ändras.** Appendix I och en punkt i Article III. Ändringen:\n\n1. lägger till 15 nya uppdaterbara protokollparametrar, var och en med guardrails: nio för Ouroboros Linear Leios (CIP-0164), fyra för reference-script-gränser och prissättning, `minPoolMargin` (CIP-0023) och `maxPledgeLeverage` (CIP-0050);\n2. amenderar fyra definitioner och en liten mängd befintliga guardrails. Tre befintliga parametrar blir mer strikt begränsade: `minFeeRefScriptCostPerByte` får ett golv på 15 lovelace per byte, `poolRetireMaxEpoch` kan inte längre sättas till 0, och `minPoolCost` kan gå under 170 ada endast med en positiv `minPoolMargin`;\n3. lägger till punkt 5 i artikel III, sektion 1. Vid bedömningen av en governance actions konstitutionella giltighet får Constitutional Committee rådgöra med, eller låta analysera av, varje part man anser relevant, och måste offentliggöra att man gjort det. Detta gäller varje governance action;\n4. ersätter Guardrails Script-hash för första gången, så att de script-kontrollerbara guardrails tillämpas on-chain",
-      "_title_sha": "152da9053db1",
+      "_title_sha": "6c23ecead519",
       "_summary_sha": "3dba6ae2ad64"
     },
     {
@@ -39,14 +39,14 @@
       "type": "InfoAction",
       "proposed_epoch": 672,
       "expiration_epoch": 679,
-      "title_en": "InfoAction proposal",
-      "summary_en": "",
+      "title_en": "2027 Net Change Limit (NCL) and Domain Spending Allocations",
+      "summary_en": "This info action, part of the Cardano Ecosystem Budget Process (CEBP) effort, proposes a Net Change Limit (NCL) at 520,000,000 ada for 2027 (520,000,000,000,000 lovelace), valid from epoch 683 (starting 29 January 2027, 21:44:51 UTC) to epoch 755 (ending 29 January 2028, 21:44:51 UTC) (inclusive), the buffer period between the expiration of this info action and the start of the NCL will allow DReps to familiarize themselves with the new NCL structure, enabling them to make better-informed decisions on future withdrawals.\n\nAdditionally, the info action divides the NCL into seven domains, each with its own spending cap. Every treasury withdrawal in 2027 should state which domain it draws from, and counts against that domain’s cap.\n\nIf agreed by DReps under guardrail TREASURY-01a, this NCL replaces the NCL currently in effect from the start of epoch 683. Withdrawals enacted before epoch 683 do not count toward this limit. Gov.Action ID: [gov_action15atytcy8ru7mkcs8m7r8mx7k5x36t0h6grtgmak6v5wmf4nq07lsqhakceq](https://explorer.cardano.org/governance-action?id=a75645e0871f3dbb6207df867d9bd6a1a3a5befa40d68df6da651db4d6607fbf00)",
       "url": "https://gov.tools/governance_actions/gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
       "block_time": "2026-12-10T17:59:28.000Z",
       "deposit_ada": 100000,
-      "title_sv": "InfoAction-förslag",
+      "title_sv": "2027 gräns för nettoförändring (NCL) och domänfördelning av utgifter",
       "summary_sv": "Denna info action, en del av arbetet med Cardano Ecosystem Budget Process (CEBP), föreslår en Net Change Limit (NCL) på 520 000 000 ada för 2027 (520 000 000 000 000 lovelace), giltig från epoch 683 (startar 29 januari 2027, 21:44:51 UTC) till epoch 755 (avslutas 29 januari 2028, 21:44:51 UTC) (båda inkluderade). Buffertperioden mellan utgången av denna info action och start av NCL ska ge DReps möjlighet att sätta sig in i den nya NCL-strukturen, så att de kan fatta bättre underbyggda beslut om framtida uttag.\n\nDessutom delar info actionen NCL i sju domäner, var och en med sin egen utgiftstak. Varje treasury-uttag under 2027 ska ange vilket domän det hämtas från och räknas mot den domänens tak.\n\nOm DReps godkänner detta under guardrail TREASURY-01a ersätter denna NCL den NCL som för närvarande är giltig från och med start av epoch 683. Uttag som verkställs före epoch 683 räknas inte mot detta tak. Gov.Action ID: [gov_action15atytcy8ru7mkcs8m7r8mx7k5x36t0h6grtgmak6v5wmf4nq07lsqhakceq](https://explorer.cardano.org/governance-action?id=a75645e0871f3dbb6207df867d9bd6a1a3a5befa40d68df6da651db4d6607fbf00)",
-      "_title_sha": "02ddf83a1589",
+      "_title_sha": "14a140c4a12c",
       "_summary_sha": "2f3d2f065a9c"
     },
     {
@@ -55,8 +55,8 @@
       "type": "TreasuryWithdrawals",
       "proposed_epoch": 670,
       "expiration_epoch": 677,
-      "title_en": "TreasuryWithdrawals proposal",
-      "summary_en": "",
+      "title_en": "Withdraw ₳2,317,500 for Mithril Protocol continuous development and maintenance",
+      "summary_en": "Teragone Factory requests ₳2,317,500 from the Cardano Treasury to fund one quarter, Q1 2027, of continued Mithril protocol development, administered by Intersect.\n\nMithril is Cardano’s stake-based threshold multi-signature protocol which allows nodes, wallets, exchanges and light clients bootstrap and verify Cardano state in minutes instead of hours, without trusting a centralised provider.\n\nThe quarter covers six milestones:\n\n* Ledger state certification (MVP): a new certificate type so any client can download and verify the Cardano ledger state.  \n* Mithril Signer Rust library, published on crates.io, so new Rust-based node implementations can produce valid Mithril signatures, supporting node diversity.  \n* Guided setup for the Mithril relay and for the aggregator, cutting SPO setup from 30–60 minutes to around 5.  \n* Debt reduction and maintenance: critical and high-severity bugs resolved, new Cardano node versions supported.  \n* Hosting of production and testing aggregators, SNARK provers, artifacts and Leios readiness.",
       "url": "https://gov.tools/governance_actions/gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr",
       "block_time": "2026-11-27T10:31:30.000Z",
       "deposit_ada": 100000,
@@ -65,9 +65,9 @@
         "block_time": "2026-12-06T11:52:29.000Z",
         "rationale_sv": "iFly (SWADA) röstar JA på ett kvartal till för Mithril.\nVarför ja: Mithril gör att vem som helst kan starta en Cardano-nod från ett certifierat ögonblicksavtryck på minuter i stället för att synka i över ett dygn. För en liten operatör är det en verklig förbättring: en snabbare väg tillbaka efter ett haveri och en lägre tröskel för nya operatörer. Det är i drift i dag, begäran gäller ett enda kvartal, och pengarna ligger i Intersects kontrakt på kedjan och betalas ut per milstolpe med en utomstående granskare.\nMin största reservation är deltagandet. Enligt aggregatorns egna siffror signerar 228 av 2 663 pooler, med 17,7 % av staken, och SWADA är inte en av dem. Signering är obetald, och förslaget har ingen plan för att ändra på det. Månadskostnaden är 22 % högre än i förra anslaget och ungefär två tredjedelar går till nya funktioner snarare än underhåll.\nInför nästa begäran vill jag se en kostnadssatt plan för 2027, ett mål för hur stor andel av staken som ska signera, och vad operatörer får för att delta. Det här kvartalet är en bro. Den längre planen måste svara på de frågorna."
       },
-      "title_sv": "TreasuryWithdrawals-förslag",
+      "title_sv": "Ta ut ₳2 317 500 för kontinuerlig utveckling och underhåll av Mithril Protocol",
       "summary_sv": "Teragone Factory ansöker om ₳2,317,500 från Cardano Treasury för att finansiera ett kvartal, Q1 2027, av fortsatt utveckling av Mithril-protokollet, förvaltadt av Intersect.\n\nMithril är Cardanos stake-baserade tröskel-multisignaturprotokoll som gör att noder, plånböcker, exchanges och light clients kan bootstrap:a och verifiera Cardanos state på minuter istället för timmar, utan att lita på en centraliserad leverantör.\n\nKvartalet omfattar sex milstolpar:\n\n* Certifiering av ledger state (MVP): en ny certifikatyp så att vilken klient som helst kan ladda ner och verifiera Cardanos ledger state. * Mithril Signer Rust-bibliotek, publicerat på crates.io, så att nya Rust-baserade nodimplementationer kan producera giltiga Mithril-signaturer, vilket stödjer noddiversitet.\n* Guidad konfiguration för Mithril-reläet och för aggregatorn, vilket kortar ned SPO:as konfigurationstid från 30–60 minuter till cirka 5 minuter.\n* Skuldreducering och underhåll: kritiska buggar och buggar med hög allvarlighetsgrad åtgärdade, nya Cardano node-versioner stöds.\n* Hosting av aggregatorer för produktion och testning, SNARK-provers, artifacts samt Leios-redo.",
-      "_title_sha": "e881a7cf9210",
+      "_title_sha": "238216fa69a8",
       "_summary_sha": "b4db06dccbe2"
     },
     {
@@ -76,8 +76,8 @@
       "type": "TreasuryWithdrawals",
       "proposed_epoch": 670,
       "expiration_epoch": 677,
-      "title_en": "TreasuryWithdrawals proposal",
-      "summary_en": "",
+      "title_en": "Withdraw  3,120,000 ada for Republic Integration: Wallet, & Token Management",
+      "summary_en": "Republic requests a treasury withdrawal of 3,120,000 ada to integrate Cardano into its regulated private markets and on-chain infrastructure.\n\nThe work is delivered in two phases, each tied to a milestone with acceptance criteria that DReps can verify:\n\n1. **Republic Wallet:** Cardano Native Token (CNT) support so users can hold, send, and receive Cardano-based assets, with every new Republic Wallet also provisioning a self-custodial Cardano wallet.  \n2. **Token Management Platform c/o Upside:** Cardano-based assets connected to Republic's post-issuance tooling, including token holder management, cap table management, and licensed transfer agent services.\n\nRepublic and its subsidiaries hold broker-dealer, ATS, and transfer agent licenses and operate a registered funding portal, so Cardano gains a regulated path for issuers and investors without building one from scratch. The proposal aligns with Pillar 2 (Adoption & Utility) and Pillar 4 (Community & Ecosystem Growth) of the Cardano strategy framework.",
       "url": "https://gov.tools/governance_actions/gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt",
       "block_time": "2026-11-26T15:28:15.000Z",
       "deposit_ada": 100000,
@@ -86,9 +86,9 @@
         "block_time": "2026-12-06T11:55:45.000Z",
         "rationale_sv": "iFly (SWADA) röstar NEJ på Republic-integrationen.\nRakt på sak: det här är mycket pengar ur statskassan för att ett privat bolag ska lägga till Cardano i sin egen produkt och tjäna mer på den. Om integrationen är kommersiellt vettig kan Republic betala den själv, eller åtminstone dela kostnaden. Förslaget nämner ingen egen insats.\nDet som saknas: ingen emittent är namngiven, det finns inga mål för utgivna tillgångar eller användare, och leveransen visas genom inspelade demonstrationer. 600 000 ada betalas vid start för 'team setup' utan att något levererats.\nKursantagandet behöver också rättas. Budgeten är 312 000 dollar, men den räknas om efter 0,10 dollar per ada, vilket blåser upp ada-beloppet. Med dagens kurs på cirka 0,125 är det ungefär 600 000 ada mer än budgeten kräver. Texten på kedjan säger att överskott återförs. Det fullständiga förslaget som den länkar till svarar 'No' på frågan om några medel återförs till statskassan. Båda kan inte stämma.\nDet som skulle ändra min röst: en namngiven emittent och en pilot på mainnet, betalning knuten till verklig utgivning i stället för demonstrationer, en egen insats från Republic och en tydlig regel för hur överskott återförs."
       },
-      "title_sv": "TreasuryWithdrawals-förslag",
+      "title_sv": "Ta ut 3 120 000 ada för Republic Integration: plånbok och tokenhantering",
       "summary_sv": "Republic ansöker om ett treasury withdrawal på 3 120 000 ada för att integrera Cardano i sina reglerade privata marknader och on-chain-infrastruktur.\n\nArbetet levereras i två faser, var och en kopplad till en milstolpe med acceptanskriterier som DReps kan verifiera:\n\n1. **Republic Wallet:** Stöd för Cardano Native Token (CNT) så att användare kan inneha, skicka och ta emot Cardano-baserade tillgångar, varje ny Republic Wallet även proisonerar en self-custodial Cardano-wallet.\n2. **Tokenhanteringsplattform via Upside:** Cardano-baserade tillgångar anslutna till Republics verktyg efter emission, inklusive hantering av tokeninnehavare, hantering av aktieägartabell (cap table) och licensierade tjänster för överlåtelseagent.\n\nRepublic och dess dotterbolag innehar licenser som broker-dealer, ATS och överlåtelseagent samt driver en registrerad finansieringsportal, vilket ger Cardano en reglerad väg för emittenter och investerare utan att bygga upp en sådan från grunden. Proposen är i linje med pelare 2 (Adoption & Utility) och pelare 4 (Community & Ecosystem Growth) i Cardanos strategiramverk.",
-      "_title_sha": "e881a7cf9210",
+      "_title_sha": "a63312bd3b37",
       "_summary_sha": "d335f6973661"
     }
   ]
