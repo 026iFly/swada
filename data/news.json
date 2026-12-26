@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-26T12:50:27.395Z",
+  "fetched_at": "2026-12-26T17:59:32.049Z",
   "items": [
+    {
+      "id": "forum:159170",
+      "source": "Cardano Forum",
+      "title_en": ":es: SPANISH DUBBING Feliz Navidad | CH 25 Dic 2026",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/spanish-dubbing-feliz-navidad-ch-25-dic-2026/159170",
+      "date": "2026-12-26T14:00:21.803Z",
+      "score": 1,
+      "comments": 1,
+      "title_sv": ":es: SPANSK DUBBNING Glad Jul | CH 25 dec 2026",
+      "summary_sv": "",
+      "_title_sha": "d6f1862dc493",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159163",
       "source": "Cardano Forum",
@@ -97,20 +111,6 @@
       "title_sv": ":es: Spansk översättning \"Ska jag lämna Cardano...?\" med Charles Hoskinson | AllinCripto 26 Nov 2026 (DEL 1 AV 2)",
       "summary_sv": "",
       "_title_sha": "b909debbab3a",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159148",
-      "source": "Cardano Forum",
-      "title_en": "Ratify Weekly #9: Revised ₳1.92M Mithril Q1 2027 action, Dijkstra opens at 27.2% Yes, and epoch 676 denominator shift",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/ratify-weekly-9-revised-1-92m-mithril-q1-2027-action-dijkstra-opens-at-27-2-yes-and-epoch-676-denominator-shift/159148",
-      "date": "2026-12-24T10:05:19.303Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Ratify Weekly #9: Reviderad ₳1,92M Mithril Q1 2027-action, Dijkstra inleddes med 27,2% Ja, och nämnarändring i epoch 676",
-      "summary_sv": "",
-      "_title_sha": "4652255874ea",
       "_summary_sha": ""
     },
     {
