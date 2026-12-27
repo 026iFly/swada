@@ -1,6 +1,34 @@
 {
-  "fetched_at": "2026-12-27T08:40:13.108Z",
+  "fetched_at": "2026-12-27T16:00:43.437Z",
   "items": [
+    {
+      "id": "forum:159179",
+      "source": "Cardano Forum",
+      "title_en": "Hello Cardano Community — Building Real-World Water Billing Payments in Tanzania",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/hello-cardano-community-building-real-world-water-billing-payments-in-tanzania/159179",
+      "date": "2026-12-27T15:48:49.264Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Hej Cardano-gemenskap — Bygger betalningar för vattenavgifter i verkligheten i Tanzania",
+      "summary_sv": "",
+      "_title_sha": "e3abe88ec299",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159176",
+      "source": "Cardano Forum",
+      "title_en": "Adoption de Cardano, NFT, Midnight et développement de l'écosystème communautaire au Nord-Kivu: 26 décembre 2026",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/adoption-de-cardano-nft-midnight-et-developpement-de-lecosysteme-communautaire-au-nord-kivu-26-decembre-2026/159176",
+      "date": "2026-12-27T14:13:35.572Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Adoption av Cardano, NFT, Midnight och utveckling av den gemenskapsdrivna ekosystemet i Nord-Kivu: 26 december 2026",
+      "summary_sv": "",
+      "_title_sha": "11e30bb03480",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159170",
       "source": "Cardano Forum",
@@ -83,34 +111,6 @@
       "title_sv": "En fråga om MRST-08 och ångra ändringar i version 11",
       "summary_sv": "",
       "_title_sha": "6009066dc548",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159150",
-      "source": "Cardano Forum",
-      "title_en": ":es: SPANISH DUBBING ¿Me voy a ir de Cardano...? Con Charles Hoskinson | AllinCripto  26 Nov 2026 (PARTE 2 DE 2)",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/spanish-dubbing-me-voy-a-ir-de-cardano-con-charles-hoskinson-allincripto-26-nov-2026-parte-2-de-2/159150",
-      "date": "2026-12-24T14:25:56.747Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": ":es: SPANSK DUBBNING ¿Me voy a ir de Cardano...? Con Charles Hoskinson | AllinCripto 26 Nov 2026 (DEL 2 AV 2)",
-      "summary_sv": "",
-      "_title_sha": "ed8e64acf35a",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159149",
-      "source": "Cardano Forum",
-      "title_en": ":es: SPANISH DUBBING ¿Me voy a ir de Cardano...? Con Charles Hoskinson | AllinCripto  26 Nov 2026 (PARTE 1 DE 2)",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/spanish-dubbing-me-voy-a-ir-de-cardano-con-charles-hoskinson-allincripto-26-nov-2026-parte-1-de-2/159149",
-      "date": "2026-12-24T14:22:14.090Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": ":es: Spansk översättning \"Ska jag lämna Cardano...?\" med Charles Hoskinson | AllinCripto 26 Nov 2026 (DEL 1 AV 2)",
-      "summary_sv": "",
-      "_title_sha": "b909debbab3a",
       "_summary_sha": ""
     },
     {
