@@ -1,6 +1,34 @@
 {
-  "fetched_at": "2026-12-28T07:57:32.264Z",
+  "fetched_at": "2026-12-28T18:53:52.656Z",
   "items": [
+    {
+      "id": "forum:159188",
+      "source": "Cardano Forum",
+      "title_en": "My Telegram account was hijacked",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/my-telegram-account-was-hijacked/159188",
+      "date": "2026-12-28T18:06:56.287Z",
+      "score": 1,
+      "comments": 0,
+      "title_sv": "Mitt Telegram-konto kapades",
+      "summary_sv": "",
+      "_title_sha": "5513c77e094f",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159184",
+      "source": "Cardano Forum",
+      "title_en": "CARDANO HEBDO #012 Cardano : construire, partager et se ressourcer Période : 21–27 décembre 2026 Comprendre l’écosystème, une semaine à la fois",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-hebdo-012-cardano-construire-partager-et-se-ressourcer-periode-21-27-decembre-2026-comprendre-l-ecosysteme-une-semaine-a-la-fois/159184",
+      "date": "2026-12-28T09:56:26.809Z",
+      "score": 1,
+      "comments": 0,
+      "title_sv": "CARDANO HEBDO #012 Cardano: bygga, dela och hitta resurser Period: 21–27 december 2026 Förstå ekosystemet, en vecka i taget",
+      "summary_sv": "",
+      "_title_sha": "064cf42c2864",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159179",
       "source": "Cardano Forum",
@@ -8,8 +36,8 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/hello-cardano-community-building-real-world-water-billing-payments-in-tanzania/159179",
       "date": "2026-12-27T15:48:49.264Z",
-      "score": 0,
-      "comments": 4,
+      "score": 4,
+      "comments": 6,
       "title_sv": "Hej Cardano-gemenskap — Bygger betalningar för vattenavgifter i verkligheten i Tanzania",
       "summary_sv": "",
       "_title_sha": "e3abe88ec299",
@@ -83,34 +111,6 @@
       "title_sv": "EMURGO och Yoroi, avregistrering av DRep",
       "summary_sv": "",
       "_title_sha": "e3ad2b8b8469",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159155",
-      "source": "Cardano Forum",
-      "title_en": "카르다노, Dijkstra 시대를 위한 헌법 개정안 CAP-12 메인넷 제출",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/dijkstra-cap-12/159155",
-      "date": "2026-12-25T03:56:43.403Z",
-      "score": 0,
-      "comments": 1,
-      "title_sv": "Cardano, inlämning av CAP-12 grundlagsrevisionen för Dijkstra-eran till mainnet",
-      "summary_sv": "",
-      "_title_sha": "f68b033a32a8",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159154",
-      "source": "Cardano Forum",
-      "title_en": "A question about MRST-08 and Reverting Changes in version 11",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/a-question-about-mrst-08-and-reverting-changes-in-version-11/159154",
-      "date": "2026-12-24T18:52:42.381Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "En fråga om MRST-08 och ångra ändringar i version 11",
-      "summary_sv": "",
-      "_title_sha": "6009066dc548",
       "_summary_sha": ""
     },
     {
