@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-28T18:53:52.656Z",
+  "fetched_at": "2026-12-29T02:18:47.933Z",
   "items": [
+    {
+      "id": "forum:159189",
+      "source": "Cardano Forum",
+      "title_en": "Scarab: towards an agreement layer for agents and businesses settled on Cardano (draft for feedback)",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/scarab-towards-an-agreement-layer-for-agents-and-businesses-settled-on-cardano-draft-for-feedback/159189",
+      "date": "2026-12-28T19:26:51.821Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Scarab: mot ett avalslager för agenter och företag som avvecklas på Cardano (utkast för feedback)",
+      "summary_sv": "",
+      "_title_sha": "dcf2627e2886",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159188",
       "source": "Cardano Forum",
@@ -97,20 +111,6 @@
       "title_sv": "Introducing Nightlane Pool [NLANE]",
       "summary_sv": "",
       "_title_sha": "cff5ddba63b0",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159156",
-      "source": "Cardano Forum",
-      "title_en": "EMURGO와 Yoroi, DRep 등록 해제",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/emurgo-yoroi-drep/159156",
-      "date": "2026-12-25T04:19:38.195Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "EMURGO och Yoroi, avregistrering av DRep",
-      "summary_sv": "",
-      "_title_sha": "e3ad2b8b8469",
       "_summary_sha": ""
     },
     {
