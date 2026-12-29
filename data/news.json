@@ -1,6 +1,48 @@
 {
-  "fetched_at": "2026-12-29T10:45:01.924Z",
+  "fetched_at": "2026-12-29T18:43:41.036Z",
   "items": [
+    {
+      "id": "forum:159215",
+      "source": "Cardano Forum",
+      "title_en": "Net Change Limit 2027 : comprendre le plafond de la trésorerie Cardano",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/net-change-limit-2027-comprendre-le-plafond-de-la-tresorerie-cardano/159215",
+      "date": "2026-12-29T15:21:25.085Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Net Change Limit 2027: förstå taket för Cardanos treasury",
+      "summary_sv": "",
+      "_title_sha": "823f0aff4a5f",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159206",
+      "source": "Cardano Forum",
+      "title_en": "Simple family chore & savings token on Cardano (built by a non-coder)",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/simple-family-chore-savings-token-on-cardano-built-by-a-non-coder/159206",
+      "date": "2026-12-29T13:48:50.555Z",
+      "score": 1,
+      "comments": 0,
+      "title_sv": "Enkel familje-tokensystem för sysslor & sparande på Cardano (byggt av en icke-kodare)",
+      "summary_sv": "",
+      "_title_sha": "8e959d55abe7",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159201",
+      "source": "Cardano Forum",
+      "title_en": "Mehr als nur der nächste Bullrun: Wie wir Nutzer langfristig an Cardano binden",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/mehr-als-nur-der-nachste-bullrun-wie-wir-nutzer-langfristig-an-cardano-binden/159201",
+      "date": "2026-12-29T12:20:06.526Z",
+      "score": 4,
+      "comments": 5,
+      "title_sv": "Mer än bara nästa bullrun: Hur vi binder användare till Cardano på lång sikt",
+      "summary_sv": "",
+      "_title_sha": "ebf20a320daa",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159196",
       "source": "Cardano Forum",
@@ -69,48 +111,6 @@
       "title_sv": "[Cardano for Everyone] Del 3: Fröfraser och tonåringar: Identitet för användare som tappar bort sin telefon",
       "summary_sv": "",
       "_title_sha": "eab05b9b7b5a",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159189",
-      "source": "Cardano Forum",
-      "title_en": "Scarab: towards an agreement layer for agents and businesses settled on Cardano (draft for feedback)",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/scarab-towards-an-agreement-layer-for-agents-and-businesses-settled-on-cardano-draft-for-feedback/159189",
-      "date": "2026-12-28T19:26:51.821Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Scarab: mot ett avalslager för agenter och företag som avvecklas på Cardano (utkast för feedback)",
-      "summary_sv": "",
-      "_title_sha": "dcf2627e2886",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159188",
-      "source": "Cardano Forum",
-      "title_en": "My Telegram account was hijacked",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/my-telegram-account-was-hijacked/159188",
-      "date": "2026-12-28T18:06:56.287Z",
-      "score": 2,
-      "comments": 1,
-      "title_sv": "Mitt Telegram-konto kapades",
-      "summary_sv": "",
-      "_title_sha": "5513c77e094f",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159184",
-      "source": "Cardano Forum",
-      "title_en": "CARDANO HEBDO #012 Cardano : construire, partager et se ressourcer Période : 21–27 décembre 2026 Comprendre l’écosystème, une semaine à la fois",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano-hebdo-012-cardano-construire-partager-et-se-ressourcer-periode-21-27-decembre-2026-comprendre-l-ecosysteme-une-semaine-a-la-fois/159184",
-      "date": "2026-12-28T09:56:26.809Z",
-      "score": 1,
-      "comments": 0,
-      "title_sv": "CARDANO HEBDO #012 Cardano: bygga, dela och hitta resurser Period: 21–27 december 2026 Förstå ekosystemet, en vecka i taget",
-      "summary_sv": "",
-      "_title_sha": "064cf42c2864",
       "_summary_sha": ""
     },
     {
