@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-30T07:49:03.336Z",
+  "fetched_at": "2026-12-30T15:58:21.298Z",
   "items": [
+    {
+      "id": "forum:159226",
+      "source": "Cardano Forum",
+      "title_en": "Cardano change sa Constitution avant Dijkstra : ce qu'on vote",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-change-sa-constitution-avant-dijkstra-ce-quon-vote/159226",
+      "date": "2026-12-30T10:23:43.216Z",
+      "score": 1,
+      "comments": 0,
+      "title_sv": "Cardanoändring sedan Constitution före Dijkstra: vad vi röstar om",
+      "summary_sv": "",
+      "_title_sha": "88ed3151ace8",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159221",
       "source": "Cardano Forum",
@@ -8,8 +22,8 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/building-long-term-loyalty-in-cardano-rewarding-those-who-stay/159221",
       "date": "2026-12-29T21:39:47.364Z",
-      "score": 0,
-      "comments": 1,
+      "score": 1,
+      "comments": 2,
       "title_sv": "Bygga långsiktig lojalitet i Cardano: Belöna de som stannar",
       "summary_sv": "",
       "_title_sha": "f525a9bac1da",
@@ -36,7 +50,7 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/simple-family-chore-savings-token-on-cardano-built-by-a-non-coder/159206",
       "date": "2026-12-29T13:48:50.555Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "title_sv": "Enkel familje-tokensystem för sysslor & sparande på Cardano (byggt av en icke-kodare)",
       "summary_sv": "",
@@ -97,20 +111,6 @@
       "title_sv": "Välkomnar 2027",
       "summary_sv": "",
       "_title_sha": "6fb7ae763944",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159193",
-      "source": "Cardano Forum",
-      "title_en": "GM from GmCat, a pixel cat building free tools on Cardano",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/gm-from-gmcat-a-pixel-cat-building-free-tools-on-cardano/159193",
-      "date": "2026-12-29T03:44:22.681Z",
-      "score": 1,
-      "comments": 0,
-      "title_sv": "GM från GmCat, en pixelkatt som bygger fria verktyg på Cardano",
-      "summary_sv": "",
-      "_title_sha": "f18dae97bed9",
       "_summary_sha": ""
     },
     {
