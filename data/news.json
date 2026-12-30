@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-29T18:43:41.036Z",
+  "fetched_at": "2026-12-30T00:24:31.209Z",
   "items": [
+    {
+      "id": "forum:159221",
+      "source": "Cardano Forum",
+      "title_en": "Building Long-Term Loyalty in Cardano: Rewarding Those Who Stay",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/building-long-term-loyalty-in-cardano-rewarding-those-who-stay/159221",
+      "date": "2026-12-29T21:39:47.364Z",
+      "score": 0,
+      "comments": 1,
+      "title_sv": "Bygga långsiktig lojalitet i Cardano: Belöna de som stannar",
+      "summary_sv": "",
+      "_title_sha": "f525a9bac1da",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159215",
       "source": "Cardano Forum",
@@ -36,8 +50,8 @@
       "summary_en": "",
       "url": "https://forum.cardano.org/t/mehr-als-nur-der-nachste-bullrun-wie-wir-nutzer-langfristig-an-cardano-binden/159201",
       "date": "2026-12-29T12:20:06.526Z",
-      "score": 4,
-      "comments": 5,
+      "score": 6,
+      "comments": 6,
       "title_sv": "Mer än bara nästa bullrun: Hur vi binder användare till Cardano på lång sikt",
       "summary_sv": "",
       "_title_sha": "ebf20a320daa",
@@ -97,20 +111,6 @@
       "title_sv": "GM från GmCat, en pixelkatt som bygger fria verktyg på Cardano",
       "summary_sv": "",
       "_title_sha": "f18dae97bed9",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159192",
-      "source": "Cardano Forum",
-      "title_en": "[Cardano for Everyone] Part 3: Seed Phrases and Teenagers: Identity for Users Who Will Lose Their Phone",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano-for-everyone-part-3-seed-phrases-and-teenagers-identity-for-users-who-will-lose-their-phone/159192",
-      "date": "2026-12-29T02:59:26.422Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "[Cardano for Everyone] Del 3: Fröfraser och tonåringar: Identitet för användare som tappar bort sin telefon",
-      "summary_sv": "",
-      "_title_sha": "eab05b9b7b5a",
       "_summary_sha": ""
     },
     {
