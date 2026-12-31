@@ -1,6 +1,48 @@
 {
-  "fetched_at": "2026-12-31T10:34:53.229Z",
+  "fetched_at": "2026-12-31T18:36:03.417Z",
   "items": [
+    {
+      "id": "forum:159248",
+      "source": "Cardano Forum",
+      "title_en": "My 2026 with Cardano, from Goma, DR Congo",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/my-2026-with-cardano-from-goma-dr-congo/159248",
+      "date": "2026-12-31T15:25:28.421Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Mitt 2026 med Cardano, från Goma, DR Kongo",
+      "summary_sv": "",
+      "_title_sha": "855e510f2e9d",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159246",
+      "source": "Cardano Forum",
+      "title_en": "« cardano mindset » poème 007 : édition spéciale 2026....Une année, douze mois, Des instants suspendus à chérir avec nostalgie",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/cardano-mindset-poeme-007-edition-speciale-2026-une-annee-douze-mois-des-instants-suspendus-a-cherir-avec-nostalgie/159246",
+      "date": "2026-12-31T13:06:41.432Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "« cardano mindset » dikt 007 : specialutgåva 2026....Ett år, tolv månader, Ögonblick suspendda att vårda med nostalgi",
+      "summary_sv": "",
+      "_title_sha": "a9bda6ff1bc4",
+      "_summary_sha": ""
+    },
+    {
+      "id": "forum:159245",
+      "source": "Cardano Forum",
+      "title_en": ":es: SPANISH DUBBING Primeros Inversores de SpaceX hablan sobre el rol de Cardano en la economía Bitcoin | CF 4 Dic 2026",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/spanish-dubbing-primeros-inversores-de-spacex-hablan-sobre-el-rol-de-cardano-en-la-economia-bitcoin-cf-4-dic-2026/159245",
+      "date": "2026-12-31T12:14:01.006Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": ":es: Spansk dubbing De första investerarna i SpaceX talar om Cardanos roll i Bitcoin-ekonomin | CF 4 dec 2026",
+      "summary_sv": "",
+      "_title_sha": "910dae300444",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159243",
       "source": "Cardano Forum",
@@ -69,48 +111,6 @@
       "title_sv": "Cardanoändring sedan Constitution före Dijkstra: vad vi röstar om",
       "summary_sv": "",
       "_title_sha": "88ed3151ace8",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159221",
-      "source": "Cardano Forum",
-      "title_en": "Building Long-Term Loyalty in Cardano: Rewarding Those Who Stay",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/building-long-term-loyalty-in-cardano-rewarding-those-who-stay/159221",
-      "date": "2026-12-29T21:39:47.364Z",
-      "score": 1,
-      "comments": 3,
-      "title_sv": "Bygga långsiktig lojalitet i Cardano: Belöna de som stannar",
-      "summary_sv": "",
-      "_title_sha": "f525a9bac1da",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159215",
-      "source": "Cardano Forum",
-      "title_en": "Net Change Limit 2027 : comprendre le plafond de la trésorerie Cardano",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/net-change-limit-2027-comprendre-le-plafond-de-la-tresorerie-cardano/159215",
-      "date": "2026-12-29T15:21:25.085Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Net Change Limit 2027: förstå taket för Cardanos treasury",
-      "summary_sv": "",
-      "_title_sha": "823f0aff4a5f",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159206",
-      "source": "Cardano Forum",
-      "title_en": "Simple family chore & savings token on Cardano (built by a non-coder)",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/simple-family-chore-savings-token-on-cardano-built-by-a-non-coder/159206",
-      "date": "2026-12-29T13:48:50.555Z",
-      "score": 2,
-      "comments": 0,
-      "title_sv": "Enkel familje-tokensystem för sysslor & sparande på Cardano (byggt av en icke-kodare)",
-      "summary_sv": "",
-      "_title_sha": "8e959d55abe7",
       "_summary_sha": ""
     },
     {
