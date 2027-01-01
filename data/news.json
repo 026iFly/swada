@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2027-01-01T08:03:07.035Z",
+  "fetched_at": "2027-01-01T16:34:37.697Z",
   "items": [
+    {
+      "id": "forum:159254",
+      "source": "Cardano Forum",
+      "title_en": "An Experimental Cardano Stake Pool Monitoring Project",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/an-experimental-cardano-stake-pool-monitoring-project/159254",
+      "date": "2027-01-01T12:04:20.292Z",
+      "score": 0,
+      "comments": 0,
+      "title_sv": "Ett experimentellt övervakningsprojekt för Cardano stake pools",
+      "summary_sv": "",
+      "_title_sha": "c07df1071b4a",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159248",
       "source": "Cardano Forum",
@@ -97,20 +111,6 @@
       "title_sv": "Cardano publicerar roadmaps för kvantresistens",
       "summary_sv": "",
       "_title_sha": "2280fa974170",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159226",
-      "source": "Cardano Forum",
-      "title_en": "Cardano change sa Constitution avant Dijkstra : ce qu'on vote",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano-change-sa-constitution-avant-dijkstra-ce-quon-vote/159226",
-      "date": "2026-12-30T10:23:43.216Z",
-      "score": 1,
-      "comments": 0,
-      "title_sv": "Cardanoändring sedan Constitution före Dijkstra: vad vi röstar om",
-      "summary_sv": "",
-      "_title_sha": "88ed3151ace8",
       "_summary_sha": ""
     },
     {
