@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2027-01-01T22:39:21.471Z",
+  "fetched_at": "2027-01-02T03:18:39.822Z",
   "items": [
+    {
+      "id": "forum:159260",
+      "source": "Cardano Forum",
+      "title_en": "Seeking independent Cardano Preprod collaborators for academic research",
+      "summary_en": "",
+      "url": "https://forum.cardano.org/t/seeking-independent-cardano-preprod-collaborators-for-academic-research/159260",
+      "date": "2027-01-01T23:02:44.468Z",
+      "score": 0,
+      "comments": 2,
+      "title_sv": "Söker oberoende samarbetspartners för Cardano Preprod inom akademisk forskning",
+      "summary_sv": "",
+      "_title_sha": "c45276391bc4",
+      "_summary_sha": ""
+    },
     {
       "id": "forum:159254",
       "source": "Cardano Forum",
@@ -9,7 +23,7 @@
       "url": "https://forum.cardano.org/t/an-experimental-cardano-stake-pool-monitoring-project/159254",
       "date": "2027-01-01T12:04:20.292Z",
       "score": 0,
-      "comments": 0,
+      "comments": 1,
       "title_sv": "Ett experimentellt övervakningsprojekt för Cardano stake pools",
       "summary_sv": "",
       "_title_sha": "c07df1071b4a",
@@ -97,20 +111,6 @@
       "title_sv": "Treasury-dubbelbeloppet och avgången av en delegerad representant med 550 miljoner ADA",
       "summary_sv": "",
       "_title_sha": "54c7bbc9a3b3",
-      "_summary_sha": ""
-    },
-    {
-      "id": "forum:159238",
-      "source": "Cardano Forum",
-      "title_en": "Cardano 양자 내성 로드맵 발표",
-      "summary_en": "",
-      "url": "https://forum.cardano.org/t/cardano/159238",
-      "date": "2026-12-31T02:50:43.076Z",
-      "score": 0,
-      "comments": 0,
-      "title_sv": "Cardano publicerar roadmaps för kvantresistens",
-      "summary_sv": "",
-      "_title_sha": "2280fa974170",
       "_summary_sha": ""
     },
     {
